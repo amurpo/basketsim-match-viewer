@@ -1,0 +1,7 @@
+/* The demo page's own pieces. In the game the team is a link to its club
+ * (.replay-board-row a); here it is a plain span laid out the same way. */
+.demo-team { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+.demo-team span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.demo-pick { color: #5b6370; font-size: 13px; }
+.demo-pick select { margin-left: 6px; font: inherit; }
+.replay-heading { margin-bottom: 14px; }

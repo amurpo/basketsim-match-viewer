@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match viewer · Basketsim</title>
+<link rel="stylesheet" href="static/match/replay.css">
+<link rel="stylesheet" href="demo/demo.css">
+</head>
+<body>
+<!-- The same markup the game's matchreplay.gohtml draws, so that viewer.js
+     runs unchanged. demo/page.js fills in the match and starts it. -->
+<main class="replay-window">
+<header class="replay-heading"><h1>Match viewer <small class="replay-alpha">Alpha version</small></h1><label class="demo-pick">Match <select id="demo-match"></select></label></header>
+<p id="replay-status" class="replay-status" role="status" hidden></p>
+<div id="match-replay" class="replay-grid" tabindex="0" aria-label="Match viewer">
+<section class="replay-main">
+<div class="replay-card">
+<div class="replay-tv">
+<div class="replay-spot" id="replay-spot"><span id="demo-arena"></span><small id="demo-crowd"></small></div>
+<div class="replay-board">
+<div class="replay-board-row replay-home"><i class="replay-dot"></i><span class="demo-team"><span id="demo-home"></span></span><b id="replay-score-home">0</b></div>
+<div class="replay-board-row replay-away"><i class="replay-dot"></i><span class="demo-team"><span id="demo-away"></span></span><b id="replay-score-away">0</b></div>
+<div class="replay-clock" id="replay-clock"></div>
+</div>
+</div>
+<div id="replay-stage" class="replay-stage"><canvas id="replay-court" role="img" aria-label="Animated basketball court"></canvas></div>
+<table class="replay-tactics">
+<thead><tr><td></td><th scope="col"><i class="replay-dot replay-home"></i><span id="demo-home-tactics"></span></th><th scope="col"><i class="replay-dot replay-away"></i><span id="demo-away-tactics"></span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Off</th><td id="demo-home-off"></td><td id="demo-away-off"></td></tr>
+<tr><th scope="row">Def</th><td id="demo-home-def"></td><td id="demo-away-def"></td></tr>
+</tbody>
+</table>
+<div class="replay-controls" id="replay-controls" hidden>
+<button type="button" data-action="previous" title="Previous play (←)">‹ Previous play</button>
+<button type="button" data-action="play" title="Play / pause (space)" aria-pressed="false">Play</button>
+<button type="button" data-action="next" title="Next play (→)">Next play ›</button>
+<button type="button" data-action="sound" aria-pressed="false">Mute</button>
+<label class="replay-speed">Speed <select id="replay-speed"><option value="0.5">×0.5</option><option value="1" selected>×1</option><option value="2">×2</option><option value="4">×4</option><option value="8">×8</option><option value="16">×16</option></select></label>
+<input id="replay-seek" class="replay-seek" type="range" min="0" max="0" value="0" aria-label="Choose a play">
+<output id="replay-count" class="replay-count"></output>
+</div>
+<p id="replay-error" class="replay-notice" role="alert" hidden>The match viewer could not be started.</p>
+<noscript><p class="replay-notice">Enable JavaScript to watch the animated court.</p></noscript>
+</div>
+<details class="replay-card replay-stats"><summary>Match stats</summary><div id="replay-stats"></div></details>
+</section>
+<aside class="replay-card replay-commentary"><h2>Commentary</h2><div class="replay-feed" id="replay-feed" tabindex="0" aria-label="Commentary"><p class="replay-empty">Press Play to watch the match.</p></div></aside>
+</div>
+</main>
+<script type="module" src="demo/page.js"></script>
+</body>
+</html>

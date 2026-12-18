@@ -1,0 +1,6289 @@
+{
+ "labels": {
+  "assist": "Assist: {player}",
+  "blocks": "BLOCK · {total} BLK",
+  "column_2P": "2P",
+  "column_3P": "3P",
+  "column_AST": "AS",
+  "column_BLK": "BL",
+  "column_FO": "FO",
+  "column_FT": "FT",
+  "column_PTS": "PS",
+  "column_STL": "ST",
+  "column_TO": "TO",
+  "column_TRB": "REB",
+  "count": "{current} / {total}",
+  "empty_feed": "Press Play to watch the match.",
+  "error": "The match viewer could not be started.",
+  "label_and_one": "{points} AND-ONE",
+  "label_block": "BLK",
+  "label_final": "FINAL",
+  "label_foul": "FOUL",
+  "label_fouled_out": "FOULED OUT",
+  "label_free_throws": "FT {shots}",
+  "label_halftime": "HALF-TIME",
+  "label_injured": "INJURED",
+  "label_intentional_foul": "INT. FOUL",
+  "label_offensive_foul": "OFF. FOUL",
+  "label_quarter_end": "END OF Q{quarter}",
+  "label_rebound": "REB",
+  "label_steal": "STL",
+  "label_stopped": "STOPPED",
+  "label_substitution": "SUB",
+  "label_turnover": "TO",
+  "label_walkover": "WALKOVER",
+  "live": "LIVE",
+  "live_count": "{current} / {total} available",
+  "live_error": "The viewer stopped after an error. Reload the page to go on watching.",
+  "live_finished": "Match finished",
+  "live_finishing": "Playing the remaining published events",
+  "live_paused": "Playback paused · New plays will keep arriving",
+  "live_reconnect": "Connection interrupted · Retrying",
+  "live_session": "Your session has expired. Sign in again and reopen the viewer.",
+  "live_starting": "Waiting for the match to start. The viewer will open automatically.",
+  "live_waiting": "LIVE · Waiting for the next play",
+  "move_came_on": "Came on",
+  "move_fouled_out": "Fouled out",
+  "move_injury": "Injury",
+  "mute": "Mute",
+  "on_court": "On court",
+  "overtime": "OT",
+  "pause": "Pause",
+  "play": "Play",
+  "player": "Player",
+  "points": "+{points} · {total} PTS",
+  "quarter": "Q{quarter}",
+  "rebounds": "REBOUND · {total} REB",
+  "steals": "STEAL · {total} STL",
+  "total": "Total",
+  "unmute": "Unmute"
+ },
+ "replay": {
+  "id": 59979,
+  "waiting": false,
+  "pruned": false,
+  "live": false,
+  "home": {
+   "id": 1,
+   "name": "Pinecrest Bears",
+   "logo": "",
+   "jersey": {
+    "id": "jersey",
+    "colors": [
+     "#1f4fa3",
+     "#ffffff",
+     "#0f2a5c"
+    ]
+   }
+  },
+  "away": {
+   "id": 2,
+   "name": "Sunvale Rockets",
+   "logo": "",
+   "jersey": {
+    "id": "jersey4",
+    "colors": [
+     "#f07a1a",
+     "#ffffff",
+     "#1b1b1b"
+    ]
+   }
+  },
+  "arena": "Pinecrest Gym",
+  "crowd": 2593,
+  "type": 2,
+  "lineup": {
+   "away": {
+    "starters": [
+     14185,
+     14186,
+     14187,
+     14188,
+     14189
+    ],
+    "bench": [
+     14180,
+     14181,
+     14182,
+     14183,
+     14184
+    ]
+   },
+   "home": {
+    "starters": [
+     13379,
+     734,
+     743,
+     744,
+     741
+    ],
+    "bench": [
+     13771,
+     13837,
+     13640,
+     14178,
+     733
+    ]
+   }
+  },
+  "tactics": {
+   "away": {
+    "off": 0,
+    "def": 0
+   },
+   "home": {
+    "off": 0,
+    "def": 0
+   }
+  },
+  "players": {
+   "13379": {
+    "name": "Nibaldo Ramírez",
+    "position": 1,
+    "shirt": 22,
+    "age": 19,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#ddb7a0",
+      "id": "body4",
+      "size": 0.938
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 1.16
+     },
+     "eye": {
+      "angle": 3,
+      "id": "eye8"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 12,
+      "id": "eyebrow12"
+     },
+     "facialHair": {
+      "id": "goatee-thin-stache"
+     },
+     "fatness": 0.183,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#272421",
+      "flip": true,
+      "id": "short"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head18",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey5"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth4"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose11",
+      "size": 1.2
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "13640": {
+    "name": "Michael Grima",
+    "position": 3,
+    "shirt": 25,
+    "age": 23,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#ddb7a0",
+      "id": "body4",
+      "size": 0.991
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 1.17
+     },
+     "eye": {
+      "angle": -4,
+      "id": "eye12"
+     },
+     "eyeColor": "#7a5a2e",
+     "eyeLine": {
+      "id": "line6"
+     },
+     "eyebrow": {
+      "angle": -10,
+      "id": "eyebrow1"
+     },
+     "facialHair": {
+      "id": "beard5"
+     },
+     "fatness": 0.436,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#2C1608",
+      "flip": true,
+      "id": "longHair"
+     },
+     "hairBg": {
+      "id": "longHair"
+     },
+     "head": {
+      "id": "head17",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey5"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "smile4"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose6",
+      "size": 1.03
+     },
+     "smileLine": {
+      "id": "line2",
+      "size": 1.39
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "13771": {
+    "name": "Stamenko Čabarkapa",
+    "position": 1,
+    "shirt": 31,
+    "age": 22,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#f2d6cb",
+      "id": "body2",
+      "size": 0.94
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 1.35
+     },
+     "eye": {
+      "angle": -5,
+      "id": "eye7"
+     },
+     "eyeColor": "#4f7a3a",
+     "eyeLine": {
+      "id": "line3"
+     },
+     "eyebrow": {
+      "angle": -14,
+      "id": "eyebrow8"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.193,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#3D2314",
+      "flip": true,
+      "id": "spike2"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head11",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey"
+     },
+     "miscLine": {
+      "id": "forehead2"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "angry"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose14",
+      "size": 1.09
+     },
+     "smileLine": {
+      "id": "line3",
+      "size": 0.6
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "13837": {
+    "name": "Tong Tanasugarn",
+    "position": 2,
+    "shirt": 10,
+    "age": 20,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#8d5a45",
+      "id": "body2",
+      "size": 0.932
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 0.79
+     },
+     "eye": {
+      "angle": -5,
+      "id": "eye19"
+     },
+     "eyeColor": "#1f140c",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 5,
+      "id": "eyebrow13"
+     },
+     "facialHair": {
+      "id": "goatee12"
+     },
+     "fatness": 0.152,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#1c1008",
+      "flip": true,
+      "id": "messy-short"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head3",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey2"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "mouth8"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose12",
+      "size": 0.97
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14178": {
+    "name": "Amin Zulkifli",
+    "position": 4,
+    "shirt": 11,
+    "age": 19,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#f0c5a3",
+      "id": "body5",
+      "size": 0.988
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 0.94
+     },
+     "eye": {
+      "angle": 6,
+      "id": "eye2"
+     },
+     "eyeColor": "#1f140c",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 12,
+      "id": "eyebrow13"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.421,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#1c1008",
+      "flip": false,
+      "id": "crop-fade"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head2",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey5"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "straight"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose3",
+      "size": 0.88
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.31
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14180": {
+    "name": "Mauricio Ebensperger",
+    "position": 1,
+    "shirt": 0,
+    "age": 17,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#bb876f",
+      "id": "body5",
+      "size": 0.965
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 0.83
+     },
+     "eye": {
+      "angle": -7,
+      "id": "eye8"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -2,
+      "id": "eyebrow11"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.31,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#5A3825",
+      "flip": true,
+      "id": "short-fade-2"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head2",
+      "shave": "rgba(0,0,0,0.1)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth2"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose9",
+      "size": 0.84
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.65
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14181": {
+    "name": "Christopher Ruiz",
+    "position": 2,
+    "shirt": 0,
+    "age": 20,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#8d5a45",
+      "id": "body4",
+      "size": 0.999
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 0.85
+     },
+     "eye": {
+      "angle": 0,
+      "id": "eye13"
+     },
+     "eyeColor": "#1f140c",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 6,
+      "id": "eyebrow6"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.477,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#1c1008",
+      "flip": true,
+      "id": "crop-fade2"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head2",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "smile4"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose13",
+      "size": 0.97
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.5
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14182": {
+    "name": "Leandro Palma",
+    "position": 3,
+    "shirt": 0,
+    "age": 19,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#d2a48a",
+      "id": "body5",
+      "size": 0.937
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 1.12
+     },
+     "eye": {
+      "angle": 5,
+      "id": "eye6"
+     },
+     "eyeColor": "#4f7a3a",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -6,
+      "id": "eyebrow12"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.178,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#5A3825",
+      "flip": true,
+      "id": "spike2"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head3",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey3"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "mouth5"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose4",
+      "size": 0.87
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.71
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14183": {
+    "name": "Roberto López",
+    "position": 4,
+    "shirt": 0,
+    "age": 16,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#d2a48a",
+      "id": "body3",
+      "size": 0.938
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 1.19
+     },
+     "eye": {
+      "angle": -8,
+      "id": "eye1"
+     },
+     "eyeColor": "#1f140c",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -4,
+      "id": "eyebrow3"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.181,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#272421",
+      "flip": true,
+      "id": "middle-part"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head4",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "side"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose6",
+      "size": 0.74
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.69
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14184": {
+    "name": "Julio Sepúlveda",
+    "position": 5,
+    "shirt": 0,
+    "age": 22,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#d2a48a",
+      "id": "body",
+      "size": 0.997
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 0.86
+     },
+     "eye": {
+      "angle": 1,
+      "id": "eye2"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "line6"
+     },
+     "eyebrow": {
+      "angle": 9,
+      "id": "eyebrow11"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.464,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#272421",
+      "flip": false,
+      "id": "juice"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head1",
+      "shave": "rgba(0,0,0,0.06)"
+     },
+     "jersey": {
+      "id": "jersey3"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "smile3"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose8",
+      "size": 1.01
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 1.09
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14185": {
+    "name": "Isaías Ahumada",
+    "position": 1,
+    "shirt": 0,
+    "age": 18,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#eac2ab",
+      "id": "body",
+      "size": 0.994
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 1.07
+     },
+     "eye": {
+      "angle": 6,
+      "id": "eye15"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 0,
+      "id": "eyebrow5"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.452,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#2C1608",
+      "flip": true,
+      "id": "faux-hawk"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head1",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth6"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose6",
+      "size": 0.95
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.31
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14186": {
+    "name": "Claudio Villegas",
+    "position": 2,
+    "shirt": 0,
+    "age": 20,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#d2a48a",
+      "id": "body2",
+      "size": 1
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 0.87
+     },
+     "eye": {
+      "angle": -7,
+      "id": "eye17"
+     },
+     "eyeColor": "#7a5a2e",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -5,
+      "id": "eyebrow13"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.478,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#2C1608",
+      "flip": false,
+      "id": "middle-part"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head1",
+      "shave": "rgba(0,0,0,0.05)"
+     },
+     "jersey": {
+      "id": "jersey3"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "angry"
+     },
+     "nose": {
+      "flip": false,
+      "id": "small",
+      "size": 0.89
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.47
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14187": {
+    "name": "Juan Morales",
+    "position": 3,
+    "shirt": 0,
+    "age": 19,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#a67358",
+      "id": "body5",
+      "size": 0.963
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 1.12
+     },
+     "eye": {
+      "angle": 0,
+      "id": "eye13"
+     },
+     "eyeColor": "#7a5a2e",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -5,
+      "id": "eyebrow16"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.304,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#2C1608",
+      "flip": false,
+      "id": "emo"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head2",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey2"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "mouth5"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose13",
+      "size": 0.77
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.39
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14188": {
+    "name": "Damián Romero",
+    "position": 4,
+    "shirt": 0,
+    "age": 17,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#ddb7a0",
+      "id": "body",
+      "size": 0.976
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 1
+     },
+     "eye": {
+      "angle": 6,
+      "id": "eye4"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 5,
+      "id": "eyebrow1"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.367,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#5A3825",
+      "flip": false,
+      "id": "juice"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head11",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth8"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose9",
+      "size": 0.78
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.41
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "14189": {
+    "name": "Wladimir Quiroz",
+    "position": 5,
+    "shirt": 0,
+    "age": 17,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#f6dfd3",
+      "id": "body2",
+      "size": 0.939
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 1.16
+     },
+     "eye": {
+      "angle": -8,
+      "id": "eye8"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -6,
+      "id": "eyebrow18"
+     },
+     "facialHair": {
+      "id": "fullgoatee2"
+     },
+     "fatness": 0.189,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#5A3825",
+      "flip": true,
+      "id": "crop-fade"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head3",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey3"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "straight"
+     },
+     "nose": {
+      "flip": false,
+      "id": "small",
+      "size": 0.8
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.6
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "733": {
+    "name": "Pablo Cortés",
+    "position": 5,
+    "shirt": 5,
+    "age": 19,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#bb876f",
+      "id": "body2",
+      "size": 0.997
+     },
+     "ear": {
+      "id": "ear2",
+      "size": 1.12
+     },
+     "eye": {
+      "angle": -8,
+      "id": "eye9"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -8,
+      "id": "eyebrow19"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.465,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#3D2314",
+      "flip": false,
+      "id": "shaggy1"
+     },
+     "hairBg": {
+      "id": "shaggy"
+     },
+     "head": {
+      "id": "head6",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose14",
+      "size": 1.08
+     },
+     "smileLine": {
+      "id": "line3",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "734": {
+    "name": "Gonzalo Torres",
+    "position": 2,
+    "shirt": 42,
+    "age": 20,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#8d5a45",
+      "id": "body2",
+      "size": 0.996
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 0.74
+     },
+     "eye": {
+      "angle": -7,
+      "id": "eye2"
+     },
+     "eyeColor": "#1f140c",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 7,
+      "id": "eyebrow17"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.46,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#272421",
+      "flip": true,
+      "id": "messy-short"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head1",
+      "shave": "rgba(0,0,0,0.19)"
+     },
+     "jersey": {
+      "id": "jersey2"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "mouth2"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose7",
+      "size": 0.89
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "741": {
+    "name": "Luis Rivera",
+    "position": 5,
+    "shirt": 4,
+    "age": 21,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#ddb7a0",
+      "id": "body",
+      "size": 1.006
+     },
+     "ear": {
+      "id": "ear1",
+      "size": 1.26
+     },
+     "eye": {
+      "angle": 6,
+      "id": "eye15"
+     },
+     "eyeColor": "#3f6fa8",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -8,
+      "id": "eyebrow16"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.51,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#3D2314",
+      "flip": true,
+      "id": "short3"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head7",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey5"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "smile2"
+     },
+     "nose": {
+      "flip": false,
+      "id": "nose2",
+      "size": 0.88
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "743": {
+    "name": "Agustín Campos",
+    "position": 3,
+    "shirt": 1,
+    "age": 21,
+    "face": {
+     "accessories": {
+      "id": "none"
+     },
+     "body": {
+      "color": "#bb876f",
+      "id": "body5",
+      "size": 0.994
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 1.39
+     },
+     "eye": {
+      "angle": 0,
+      "id": "eye4"
+     },
+     "eyeColor": "#7a5a2e",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": 4,
+      "id": "eyebrow11"
+     },
+     "facialHair": {
+      "id": "none"
+     },
+     "fatness": 0.452,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#5A3825",
+      "flip": true,
+      "id": "faux-hawk"
+     },
+     "hairBg": {
+      "id": "none"
+     },
+     "head": {
+      "id": "head3",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey3"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": true,
+      "id": "mouth3"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose7",
+      "size": 0.67
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.47
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   },
+   "744": {
+    "name": "Damián Jiménez",
+    "position": 4,
+    "shirt": 2,
+    "age": 18,
+    "face": {
+     "accessories": {
+      "id": "headband"
+     },
+     "body": {
+      "color": "#d2a48a",
+      "id": "body2",
+      "size": 1.007
+     },
+     "ear": {
+      "id": "ear3",
+      "size": 0.85
+     },
+     "eye": {
+      "angle": -5,
+      "id": "eye15"
+     },
+     "eyeColor": "#4a2c17",
+     "eyeLine": {
+      "id": "none"
+     },
+     "eyebrow": {
+      "angle": -8,
+      "id": "eyebrow17"
+     },
+     "facialHair": {
+      "id": "soul"
+     },
+     "fatness": 0.513,
+     "glasses": {
+      "id": "none"
+     },
+     "hair": {
+      "color": "#3D2314",
+      "flip": true,
+      "id": "shaggy1"
+     },
+     "hairBg": {
+      "id": "shaggy"
+     },
+     "head": {
+      "id": "head8",
+      "shave": "rgba(0,0,0,0)"
+     },
+     "jersey": {
+      "id": "jersey4"
+     },
+     "miscLine": {
+      "id": "none"
+     },
+     "mouth": {
+      "flip": false,
+      "id": "closed"
+     },
+     "nose": {
+      "flip": true,
+      "id": "nose12",
+      "size": 1
+     },
+     "smileLine": {
+      "id": "none",
+      "size": 0.8
+     },
+     "teamColors": [
+      "#89bfd3",
+      "#7a1319",
+      "#07364f"
+     ]
+    }
+   }
+  },
+  "events": [
+   {
+    "id": 2534897,
+    "type": 8,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 741,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 0,
+    "clock": 0,
+    "desc": 92,
+    "html": "Missed three points attempt by \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is followed by \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e snagging the ball.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534898,
+    "type": 28,
+    "quarter": 1,
+    "p1": 741,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 0,
+    "clock": 21,
+    "desc": 545,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534899,
+    "type": 4,
+    "quarter": 1,
+    "p1": 14185,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 0,
+    "clock": 41,
+    "desc": 359,
+    "html": "Without hesitation \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e shoots from the short distance, but it's a miss and the ball is grabbed by \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e. He waits for his guards to pick up the tempo. \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e in offense.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534900,
+    "type": 5,
+    "quarter": 1,
+    "p1": 741,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 1,
+    "clock": 66,
+    "desc": 41,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e loses the handle and gives it away.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534901,
+    "type": 6,
+    "quarter": 1,
+    "p1": 14189,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 1,
+    "clock": 87,
+    "desc": 71,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e reads the pass and steals it from \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e!",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2534902,
+    "type": 26,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 1,
+    "clock": 112,
+    "desc": 413,
+    "html": "Too fast for his own good: \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e travels on the break.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534903,
+    "type": 4,
+    "quarter": 1,
+    "p1": 14185,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 1,
+    "clock": 131,
+    "desc": 504,
+    "html": "No good for \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534904,
+    "type": 8,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 734,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 2,
+    "clock": 151,
+    "desc": 85,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e misses from three, but \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e grabs the offensive rebound.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534905,
+    "type": 28,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 0,
+    "awayScore": 0,
+    "minute": 2,
+    "clock": 172,
+    "desc": 238,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534906,
+    "type": 1,
+    "quarter": 1,
+    "p1": 14185,
+    "p2": 14186,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 0,
+    "awayScore": 2,
+    "minute": 2,
+    "clock": 191,
+    "desc": 494,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e finds \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e under the basket and he finishes it. Two points. The result is \u003cb\u003e0 - 2\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534907,
+    "type": 9,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 0,
+    "awayScore": 2,
+    "minute": 2,
+    "clock": 214,
+    "desc": 372,
+    "html": "No good from deep for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534908,
+    "type": 31,
+    "quarter": 1,
+    "p1": 14186,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 2,
+    "minute": 3,
+    "clock": 234,
+    "desc": 462,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e rejects \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e at the rim! Huge block.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "blk": 1
+     }
+    ]
+   },
+   {
+    "id": 2534909,
+    "type": 6,
+    "quarter": 1,
+    "p1": 14188,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 0,
+    "awayScore": 2,
+    "minute": 3,
+    "clock": 253,
+    "desc": 71,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e reads the pass and steals it from \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e!",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2534910,
+    "type": 23,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 2,
+    "awayScore": 2,
+    "minute": 3,
+    "clock": 275,
+    "desc": 202,
+    "html": "Fast break for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e and he has no trouble converting it. \u003cb\u003e2 - 2\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534911,
+    "type": 1,
+    "quarter": 1,
+    "p1": 14186,
+    "p2": 14189,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 2,
+    "awayScore": 4,
+    "minute": 3,
+    "clock": 299,
+    "desc": 337,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e cuts to the hoop, takes the feed from \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e and scores. \u003cb\u003e2 - 4\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14189,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534912,
+    "type": 10,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 2,
+    "awayScore": 4,
+    "minute": 4,
+    "clock": 322,
+    "desc": 110,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534913,
+    "type": 16,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 2,
+    "awayScore": 4,
+    "minute": 4,
+    "clock": 322,
+    "desc": 163,
+    "html": "Nothing from the line for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e: zero from two.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534914,
+    "type": 1,
+    "quarter": 1,
+    "p1": 14186,
+    "p2": 14187,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 2,
+    "awayScore": 6,
+    "minute": 4,
+    "clock": 343,
+    "desc": 496,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e cuts to the hoop, takes the feed from \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e and scores. \u003cb\u003e2 - 6\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534915,
+    "type": 8,
+    "quarter": 1,
+    "p1": 744,
+    "p2": 743,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 2,
+    "awayScore": 6,
+    "minute": 4,
+    "clock": 363,
+    "desc": 91,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e attempts a three-pointer, but the shot is wide. Next we see very physical challenge, \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e is the strongest and wins the possession for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534916,
+    "type": 27,
+    "quarter": 1,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 4,
+    "awayScore": 6,
+    "minute": 4,
+    "clock": 386,
+    "desc": 227,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e finishes the play for two points. The score is now \u003cb\u003e4 - 6\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534917,
+    "type": 1,
+    "quarter": 1,
+    "p1": 14185,
+    "p2": 14189,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 4,
+    "awayScore": 8,
+    "minute": 4,
+    "clock": 405,
+    "desc": 494,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e finds \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e under the basket and he finishes it. Two points. The result is \u003cb\u003e4 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14189,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534918,
+    "type": 10,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 4,
+    "awayScore": 8,
+    "minute": 5,
+    "clock": 429,
+    "desc": 117,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e fouls \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e on the shot. Two free throws coming.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534919,
+    "type": 14,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 5,
+    "clock": 429,
+    "desc": 396,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e makes both foul shots. Fans of \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e are content! \u003cb\u003e6 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "ftm": 2,
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534920,
+    "type": 5,
+    "quarter": 1,
+    "p1": 14189,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 5,
+    "clock": 449,
+    "desc": 49,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e travels. Turnover.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534921,
+    "type": 8,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 13379,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 5,
+    "clock": 469,
+    "desc": 89,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e misses from three, but \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e grabs the offensive rebound.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534922,
+    "type": 29,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 13379,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 5,
+    "clock": 491,
+    "desc": 393,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e misses but \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e keeps the ball alive for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2a": 1,
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534923,
+    "type": 28,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 6,
+    "clock": 511,
+    "desc": 237,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534924,
+    "type": 4,
+    "quarter": 1,
+    "p1": 14189,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 6,
+    "awayScore": 8,
+    "minute": 6,
+    "clock": 535,
+    "desc": 505,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e's attempt is off target and \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e comes down with it.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534925,
+    "type": 7,
+    "quarter": 1,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 9,
+    "awayScore": 8,
+    "minute": 6,
+    "clock": 555,
+    "desc": 366,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e lets it fly from downtown. All net! Three points. The result is \u003cb\u003e9 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534926,
+    "type": 3,
+    "quarter": 1,
+    "p1": 14185,
+    "p2": 14187,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 9,
+    "awayScore": 8,
+    "minute": 6,
+    "clock": 576,
+    "desc": 33,
+    "html": "The shot by \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e rims out and \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e keep it alive through \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534927,
+    "type": 28,
+    "quarter": 1,
+    "p1": 14187,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 9,
+    "awayScore": 8,
+    "minute": 7,
+    "clock": 601,
+    "desc": 430,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534928,
+    "type": 8,
+    "quarter": 1,
+    "p1": 743,
+    "p2": 741,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 9,
+    "awayScore": 8,
+    "minute": 7,
+    "clock": 620,
+    "desc": 327,
+    "html": "The three by \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e is long; \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e keeps it alive for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534929,
+    "type": 27,
+    "quarter": 1,
+    "p1": 741,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 11,
+    "awayScore": 8,
+    "minute": 7,
+    "clock": 645,
+    "desc": 421,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e11 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534930,
+    "type": 5,
+    "quarter": 1,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 11,
+    "awayScore": 8,
+    "minute": 7,
+    "clock": 668,
+    "desc": 334,
+    "html": "Careless pass by \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e, \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e turn it over.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534931,
+    "type": 4,
+    "quarter": 1,
+    "p1": 744,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 11,
+    "awayScore": 8,
+    "minute": 8,
+    "clock": 687,
+    "desc": 507,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e is wide on the shot attempt and there is no real chance to regain the ball. \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e is already holding it after successful defensive rebound.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534932,
+    "type": 9,
+    "quarter": 1,
+    "p1": 14186,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 11,
+    "awayScore": 8,
+    "minute": 8,
+    "clock": 708,
+    "desc": 94,
+    "html": "No good from deep for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534933,
+    "type": 8,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 744,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 11,
+    "awayScore": 8,
+    "minute": 8,
+    "clock": 732,
+    "desc": 91,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e attempts a three-pointer, but the shot is wide. Next we see very physical challenge, \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e is the strongest and wins the possession for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534934,
+    "type": 27,
+    "quarter": 1,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 13,
+    "awayScore": 8,
+    "minute": 8,
+    "clock": 754,
+    "desc": 326,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e13 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534935,
+    "type": 6,
+    "quarter": 1,
+    "p1": 14187,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 13,
+    "awayScore": 8,
+    "minute": 9,
+    "clock": 774,
+    "desc": 291,
+    "html": "Great anticipation by \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e, who intercepts \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2534936,
+    "type": 23,
+    "quarter": 1,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 15,
+    "awayScore": 8,
+    "minute": 9,
+    "clock": 799,
+    "desc": 200,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e run, and \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e converts the layup in transition. Score is \u003cb\u003e15 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534937,
+    "type": 4,
+    "quarter": 1,
+    "p1": 14187,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 15,
+    "awayScore": 8,
+    "minute": 9,
+    "clock": 823,
+    "desc": 289,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e's attempt is off target and \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e comes down with it.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534938,
+    "type": 10,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 15,
+    "awayScore": 8,
+    "minute": 9,
+    "clock": 842,
+    "desc": 517,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534939,
+    "type": 14,
+    "quarter": 1,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 9,
+    "clock": 842,
+    "desc": 149,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e makes both foul shots. Fans of \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e are content! \u003cb\u003e17 - 8\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "ftm": 2,
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534940,
+    "type": 32,
+    "quarter": 1,
+    "p1": 0,
+    "p2": 14189,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 10,
+    "clock": 867,
+    "desc": 473,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e hooks his defender on the way to the basket. Offensive foul.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534941,
+    "type": 34,
+    "quarter": 1,
+    "p1": 0,
+    "p2": 0,
+    "side1": "",
+    "side2": "",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 10,
+    "clock": 905,
+    "desc": 266,
+    "html": "The horn sounds to end the quarter. The score is \u003cb\u003e17 - 8\u003c/b\u003e.",
+    "credits": []
+   },
+   {
+    "id": 2534942,
+    "type": 9,
+    "quarter": 2,
+    "p1": 13379,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 10,
+    "clock": 1025,
+    "desc": 98,
+    "html": "No good from deep for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534943,
+    "type": 4,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 10,
+    "clock": 1045,
+    "desc": 37,
+    "html": "Without hesitation \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e shoots from the short distance, but it's a miss and the ball is grabbed by \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e. He waits for his guards to pick up the tempo. \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e in offense.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534944,
+    "type": 6,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 10,
+    "clock": 1069,
+    "desc": 188,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e picks \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e's pocket and takes off.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "to": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2534945,
+    "type": 25,
+    "quarter": 2,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 17,
+    "awayScore": 8,
+    "minute": 11,
+    "clock": 1093,
+    "desc": 410,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e pushes the break, but the defence gets back. \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e slow it down.",
+    "credits": []
+   },
+   {
+    "id": 2534946,
+    "type": 7,
+    "quarter": 2,
+    "p1": 14185,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 17,
+    "awayScore": 11,
+    "minute": 11,
+    "clock": 1116,
+    "desc": 513,
+    "html": "After a quick dribble on the right \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e over-jumps his guard and scores for three! The score is \u003cb\u003e17 - 11\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534947,
+    "type": 1,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 744,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 19,
+    "awayScore": 11,
+    "minute": 11,
+    "clock": 1137,
+    "desc": 328,
+    "html": "Nice ball movement by \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e assists, \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e scores. Score is \u003cb\u003e19 - 11\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534948,
+    "type": 13,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 19,
+    "awayScore": 14,
+    "minute": 11,
+    "clock": 1161,
+    "desc": 137,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e hits the three and gets fouled by \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e! Four point play on the way. The result is \u003cb\u003e19 - 14\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534949,
+    "type": 22,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 19,
+    "awayScore": 14,
+    "minute": 11,
+    "clock": 1161,
+    "desc": 195,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses the bonus free throw.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fta": 1
+     }
+    ]
+   },
+   {
+    "id": 2534950,
+    "type": 4,
+    "quarter": 2,
+    "p1": 741,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 19,
+    "awayScore": 14,
+    "minute": 12,
+    "clock": 1181,
+    "desc": 36,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e's attempt is off target and \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e comes down with it.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534951,
+    "type": 13,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 19,
+    "awayScore": 17,
+    "minute": 12,
+    "clock": 1204,
+    "desc": 524,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e hits the three and gets fouled by \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e! Four point play on the way. The result is \u003cb\u003e19 - 17\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534952,
+    "type": 21,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 19,
+    "awayScore": 18,
+    "minute": 12,
+    "clock": 1204,
+    "desc": 177,
+    "html": "The bonus shot is good for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. The score is now \u003cb\u003e19 - 18\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "ftm": 1,
+      "fta": 1
+     }
+    ]
+   },
+   {
+    "id": 2534953,
+    "type": 1,
+    "quarter": 2,
+    "p1": 741,
+    "p2": 13379,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 12,
+    "clock": 1226,
+    "desc": 500,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e finds \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e under the basket and he finishes it. Two points. The result is \u003cb\u003e21 - 18\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534954,
+    "type": 4,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 12,
+    "clock": 1246,
+    "desc": 40,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e loves to display his amazing strength. After \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses a difficult shot from the left angle, he rebounds the ball with a quick and powerful move. What an attitude this guy has!",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534955,
+    "type": 4,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 13,
+    "clock": 1270,
+    "desc": 361,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e puts in all his efforts when going for a difficult shot, but it's off and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e strips the ball down for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534956,
+    "type": 10,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 13,
+    "clock": 1290,
+    "desc": 118,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534957,
+    "type": 16,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 13,
+    "clock": 1290,
+    "desc": 164,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses both free throws.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534958,
+    "type": 5,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 13,
+    "clock": 1314,
+    "desc": 43,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e travels. Turnover.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534959,
+    "type": 10,
+    "quarter": 2,
+    "p1": 14189,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 21,
+    "awayScore": 18,
+    "minute": 13,
+    "clock": 1333,
+    "desc": 106,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534960,
+    "type": 14,
+    "quarter": 2,
+    "p1": 14189,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 21,
+    "awayScore": 20,
+    "minute": 13,
+    "clock": 1333,
+    "desc": 148,
+    "html": "Two from two at the line for \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e. The score is now \u003cb\u003e21 - 20\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "ftm": 2,
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534961,
+    "type": 12,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 23,
+    "awayScore": 20,
+    "minute": 14,
+    "clock": 1358,
+    "desc": 522,
+    "html": "After fast attack \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e nails a jumper from the left but is caught by \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. The ball still goes in and it's a chance for another point. \u003cb\u003e23 - 20\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534962,
+    "type": 21,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 24,
+    "awayScore": 20,
+    "minute": 14,
+    "clock": 1358,
+    "desc": 179,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e makes the free throw for the extra point. The result is \u003cb\u003e24 - 20\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "ftm": 1,
+      "fta": 1
+     }
+    ]
+   },
+   {
+    "id": 2534963,
+    "type": 2,
+    "quarter": 2,
+    "p1": 14189,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 24,
+    "awayScore": 22,
+    "minute": 14,
+    "clock": 1381,
+    "desc": 502,
+    "html": "One on one for \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e, and he makes it look easy. Two points. \u003cb\u003e24 - 22\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534964,
+    "type": 4,
+    "quarter": 2,
+    "p1": 743,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 24,
+    "awayScore": 22,
+    "minute": 14,
+    "clock": 1404,
+    "desc": 189,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e cleans the defensive glass.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534965,
+    "type": 1,
+    "quarter": 2,
+    "p1": 14185,
+    "p2": 14186,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 24,
+    "awayScore": 24,
+    "minute": 14,
+    "clock": 1423,
+    "desc": 194,
+    "html": "Nice ball movement by \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e assists, \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e scores. Score is \u003cb\u003e24 - 24\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534966,
+    "type": 9,
+    "quarter": 2,
+    "p1": 13379,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 24,
+    "awayScore": 24,
+    "minute": 15,
+    "clock": 1443,
+    "desc": 192,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534967,
+    "type": 9,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 24,
+    "awayScore": 24,
+    "minute": 15,
+    "clock": 1468,
+    "desc": 100,
+    "html": "No good from deep for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534968,
+    "type": 31,
+    "quarter": 2,
+    "p1": 743,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 24,
+    "awayScore": 24,
+    "minute": 15,
+    "clock": 1489,
+    "desc": 463,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e goes up and \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e sends it away.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "blk": 1
+     }
+    ]
+   },
+   {
+    "id": 2534969,
+    "type": 11,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 14189,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 24,
+    "awayScore": 24,
+    "minute": 15,
+    "clock": 1511,
+    "desc": 375,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e fouls \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e on a three point attempt. Three free throws.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534970,
+    "type": 17,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 27,
+    "awayScore": 24,
+    "minute": 15,
+    "clock": 1511,
+    "desc": 384,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e makes all three from the line. The result is \u003cb\u003e27 - 24\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "ftm": 3,
+      "fta": 3
+     }
+    ]
+   },
+   {
+    "id": 2534971,
+    "type": 8,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 14185,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 27,
+    "awayScore": 24,
+    "minute": 16,
+    "clock": 1534,
+    "desc": 327,
+    "html": "The three by \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e is long; \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e keeps it alive for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534972,
+    "type": 27,
+    "quarter": 2,
+    "p1": 14185,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 27,
+    "awayScore": 26,
+    "minute": 16,
+    "clock": 1557,
+    "desc": 224,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e27 - 26\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534973,
+    "type": 9,
+    "quarter": 2,
+    "p1": 13379,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 27,
+    "awayScore": 26,
+    "minute": 16,
+    "clock": 1578,
+    "desc": 94,
+    "html": "No good from deep for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534974,
+    "type": 5,
+    "quarter": 2,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 27,
+    "awayScore": 26,
+    "minute": 16,
+    "clock": 1602,
+    "desc": 55,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e travels. Turnover.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534975,
+    "type": 4,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 27,
+    "awayScore": 26,
+    "minute": 17,
+    "clock": 1621,
+    "desc": 35,
+    "html": "No good for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534976,
+    "type": 9,
+    "quarter": 2,
+    "p1": 14185,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 27,
+    "awayScore": 26,
+    "minute": 17,
+    "clock": 1643,
+    "desc": 93,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534977,
+    "type": 7,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 30,
+    "awayScore": 26,
+    "minute": 17,
+    "clock": 1663,
+    "desc": 292,
+    "html": "Only few seconds are left for an attack when \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e hammers a 3-pointer from out of nowhere. Score is \u003cb\u003e30 - 26\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534978,
+    "type": 9,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 30,
+    "awayScore": 26,
+    "minute": 17,
+    "clock": 1684,
+    "desc": 372,
+    "html": "No good from deep for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534979,
+    "type": 7,
+    "quarter": 2,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 33,
+    "awayScore": 26,
+    "minute": 17,
+    "clock": 1703,
+    "desc": 78,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e pulls up from beyond the arc and drains it. The score is now \u003cb\u003e33 - 26\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534980,
+    "type": 9,
+    "quarter": 2,
+    "p1": 14185,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 33,
+    "awayScore": 26,
+    "minute": 18,
+    "clock": 1725,
+    "desc": 96,
+    "html": "No good from deep for \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534981,
+    "type": 10,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 33,
+    "awayScore": 26,
+    "minute": 18,
+    "clock": 1744,
+    "desc": 113,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e fouls \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e on the shot. Two free throws coming.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534982,
+    "type": 16,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 33,
+    "awayScore": 26,
+    "minute": 18,
+    "clock": 1744,
+    "desc": 340,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e misses both free throws.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2534983,
+    "type": 12,
+    "quarter": 2,
+    "p1": 14188,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 33,
+    "awayScore": 28,
+    "minute": 18,
+    "clock": 1768,
+    "desc": 132,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e finishes despite the foul. Two points and one. The score is now \u003cb\u003e33 - 28\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2534984,
+    "type": 21,
+    "quarter": 2,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 33,
+    "awayScore": 29,
+    "minute": 18,
+    "clock": 1768,
+    "desc": 536,
+    "html": "The bonus shot is good for \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e. The score is now \u003cb\u003e33 - 29\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "ftm": 1,
+      "fta": 1
+     }
+    ]
+   },
+   {
+    "id": 2534985,
+    "type": 5,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 33,
+    "awayScore": 29,
+    "minute": 18,
+    "clock": 1790,
+    "desc": 47,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e loses the handle and gives it away.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534986,
+    "type": 8,
+    "quarter": 2,
+    "p1": 14186,
+    "p2": 14188,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 33,
+    "awayScore": 29,
+    "minute": 19,
+    "clock": 1811,
+    "desc": 90,
+    "html": "The three by \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e is long; \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e keeps it alive for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534987,
+    "type": 27,
+    "quarter": 2,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 33,
+    "awayScore": 31,
+    "minute": 19,
+    "clock": 1831,
+    "desc": 228,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e33 - 31\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534988,
+    "type": 4,
+    "quarter": 2,
+    "p1": 744,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 33,
+    "awayScore": 31,
+    "minute": 19,
+    "clock": 1856,
+    "desc": 189,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e cleans the defensive glass.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534989,
+    "type": 4,
+    "quarter": 2,
+    "p1": 14189,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 33,
+    "awayScore": 31,
+    "minute": 19,
+    "clock": 1878,
+    "desc": 37,
+    "html": "Without hesitation \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e shoots from the short distance, but it's a miss and the ball is grabbed by \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e. He waits for his guards to pick up the tempo. \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e in offense.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534990,
+    "type": 1,
+    "quarter": 2,
+    "p1": 734,
+    "p2": 744,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 1903,
+    "desc": 346,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e cuts to the hoop, takes the feed from \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e and scores. \u003cb\u003e35 - 31\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2534991,
+    "type": 40,
+    "quarter": 2,
+    "p1": 0,
+    "p2": 0,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 1930,
+    "desc": 314,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e played smarter defence.",
+    "credits": []
+   },
+   {
+    "id": 2534992,
+    "type": 35,
+    "quarter": 2,
+    "p1": 0,
+    "p2": 0,
+    "side1": "",
+    "side2": "",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 1937,
+    "desc": 484,
+    "html": "Halftime: \u003cb\u003e35 - 31\u003c/b\u003e. The teams head to the locker room.",
+    "credits": []
+   },
+   {
+    "id": 2534993,
+    "type": 9,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 2837,
+    "desc": 99,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534994,
+    "type": 9,
+    "quarter": 3,
+    "p1": 744,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 2858,
+    "desc": 372,
+    "html": "No good from deep for \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534995,
+    "type": 8,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 14186,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 35,
+    "awayScore": 31,
+    "minute": 20,
+    "clock": 2880,
+    "desc": 91,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e attempts a three-pointer, but the shot is wide. Next we see very physical challenge, \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e is the strongest and wins the possession for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1,
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2534996,
+    "type": 27,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 21,
+    "clock": 2902,
+    "desc": 227,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e finishes the play for two points. The score is now \u003cb\u003e35 - 33\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2534997,
+    "type": 5,
+    "quarter": 3,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 21,
+    "clock": 2925,
+    "desc": 365,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e loses the handle and gives it away.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534998,
+    "type": 5,
+    "quarter": 3,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 21,
+    "clock": 2949,
+    "desc": 60,
+    "html": "Careless pass by \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e, \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e turn it over.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2534999,
+    "type": 8,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 743,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 21,
+    "clock": 2970,
+    "desc": 327,
+    "html": "The three by \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e is long; \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e keeps it alive for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg3a": 1,
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535000,
+    "type": 28,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 22,
+    "clock": 2994,
+    "desc": 427,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535001,
+    "type": 9,
+    "quarter": 3,
+    "p1": 14188,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 35,
+    "awayScore": 33,
+    "minute": 22,
+    "clock": 3019,
+    "desc": 97,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535002,
+    "type": 1,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 13379,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 22,
+    "clock": 3039,
+    "desc": 6,
+    "html": "Nice ball movement by \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e assists, \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e scores. Score is \u003cb\u003e37 - 33\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2535003,
+    "type": 31,
+    "quarter": 3,
+    "p1": 14189,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 22,
+    "clock": 3064,
+    "desc": 462,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e rejects \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e at the rim! Huge block.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "blk": 1
+     }
+    ]
+   },
+   {
+    "id": 2535004,
+    "type": 6,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 23,
+    "clock": 3086,
+    "desc": 188,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e picks \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e's pocket and takes off.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535005,
+    "type": 26,
+    "quarter": 3,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 23,
+    "clock": 3110,
+    "desc": 412,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e rushes the fast break and throws it away.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535006,
+    "type": 3,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 14187,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 23,
+    "clock": 3132,
+    "desc": 246,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e cannot convert; \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e fights for the rebound and \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e retain possession.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535007,
+    "type": 29,
+    "quarter": 3,
+    "p1": 14187,
+    "p2": 14185,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 23,
+    "clock": 3157,
+    "desc": 242,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses but \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e keeps the ball alive for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535008,
+    "type": 28,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 24,
+    "clock": 3181,
+    "desc": 236,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e takes the defensive rebound.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535009,
+    "type": 4,
+    "quarter": 3,
+    "p1": 741,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 24,
+    "clock": 3201,
+    "desc": 361,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e puts in all his efforts when going for a difficult shot, but it's off and \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e strips the ball down for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535010,
+    "type": 4,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 24,
+    "clock": 3223,
+    "desc": 38,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e is wide on the shot attempt and there is no real chance to regain the ball. \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e is already holding it after successful defensive rebound.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535011,
+    "type": 4,
+    "quarter": 3,
+    "p1": 13379,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 37,
+    "awayScore": 33,
+    "minute": 24,
+    "clock": 3242,
+    "desc": 505,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e's attempt is off target and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e comes down with it.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535012,
+    "type": 7,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 37,
+    "awayScore": 36,
+    "minute": 25,
+    "clock": 3264,
+    "desc": 73,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e pulls up from beyond the arc and drains it. The score is now \u003cb\u003e37 - 36\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535013,
+    "type": 1,
+    "quarter": 3,
+    "p1": 13379,
+    "p2": 743,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 39,
+    "awayScore": 36,
+    "minute": 25,
+    "clock": 3289,
+    "desc": 186,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e draws the defence and dishes to \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e, who converts. The score is \u003cb\u003e39 - 36\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2535014,
+    "type": 11,
+    "quarter": 3,
+    "p1": 14187,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 39,
+    "awayScore": 36,
+    "minute": 25,
+    "clock": 3314,
+    "desc": 374,
+    "html": "Terrible foul by \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e was shooting from beyond the arc.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535015,
+    "type": 17,
+    "quarter": 3,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 39,
+    "awayScore": 39,
+    "minute": 25,
+    "clock": 3314,
+    "desc": 384,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e makes all three from the line. The result is \u003cb\u003e39 - 39\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "ftm": 3,
+      "fta": 3
+     }
+    ]
+   },
+   {
+    "id": 2535016,
+    "type": 9,
+    "quarter": 3,
+    "p1": 13379,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 39,
+    "awayScore": 39,
+    "minute": 25,
+    "clock": 3338,
+    "desc": 96,
+    "html": "No good from deep for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e boards it for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535017,
+    "type": 3,
+    "quarter": 3,
+    "p1": 14188,
+    "p2": 14186,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 39,
+    "awayScore": 39,
+    "minute": 26,
+    "clock": 3363,
+    "desc": 31,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e shoots from the left wing and it's a miss! There are few candidates to grab the ball, but the determination of \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e is inspiring, he wins the rebound and \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e are still in possession.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535018,
+    "type": 27,
+    "quarter": 3,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 39,
+    "awayScore": 41,
+    "minute": 26,
+    "clock": 3383,
+    "desc": 233,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e finishes the play for two points. The score is now \u003cb\u003e39 - 41\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535019,
+    "type": 3,
+    "quarter": 3,
+    "p1": 744,
+    "p2": 743,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 39,
+    "awayScore": 41,
+    "minute": 26,
+    "clock": 3406,
+    "desc": 246,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e cannot convert; \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e fights for the rebound and \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e retain possession.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535020,
+    "type": 27,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 41,
+    "awayScore": 41,
+    "minute": 26,
+    "clock": 3431,
+    "desc": 225,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e finishes the play for two points. The score is now \u003cb\u003e41 - 41\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535021,
+    "type": 4,
+    "quarter": 3,
+    "p1": 14188,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 41,
+    "awayScore": 41,
+    "minute": 27,
+    "clock": 3453,
+    "desc": 361,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e puts in all his efforts when going for a difficult shot, but it's off and \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e strips the ball down for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535022,
+    "type": 6,
+    "quarter": 3,
+    "p1": 741,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 41,
+    "awayScore": 41,
+    "minute": 27,
+    "clock": 3473,
+    "desc": 335,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e dribbles and passes the ball behind his back... straight to an opponent. \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e has the ball.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "to": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535023,
+    "type": 23,
+    "quarter": 3,
+    "p1": 14187,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 41,
+    "awayScore": 43,
+    "minute": 27,
+    "clock": 3495,
+    "desc": 204,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e races the other way and lays it in. Two points on the break. The result is \u003cb\u003e41 - 43\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535024,
+    "type": 7,
+    "quarter": 3,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 43,
+    "minute": 27,
+    "clock": 3515,
+    "desc": 512,
+    "html": "Three points for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e, straight through the middle of the rim. \u003cb\u003e44 - 43\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535025,
+    "type": 4,
+    "quarter": 3,
+    "p1": 14189,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 44,
+    "awayScore": 43,
+    "minute": 27,
+    "clock": 3537,
+    "desc": 361,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e puts in all his efforts when going for a difficult shot, but it's off and \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e strips the ball down for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14189,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535026,
+    "type": 4,
+    "quarter": 3,
+    "p1": 734,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 44,
+    "awayScore": 43,
+    "minute": 28,
+    "clock": 3561,
+    "desc": 35,
+    "html": "No good for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14186,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535027,
+    "type": 3,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 14188,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 44,
+    "awayScore": 43,
+    "minute": 28,
+    "clock": 3580,
+    "desc": 358,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e shoots from the left wing and it's a miss! There are few candidates to grab the ball, but the determination of \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e is inspiring, he wins the rebound and \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e are still in possession.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535028,
+    "type": 27,
+    "quarter": 3,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 45,
+    "minute": 28,
+    "clock": 3604,
+    "desc": 225,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e finishes the play for two points. The score is now \u003cb\u003e44 - 45\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535029,
+    "type": 5,
+    "quarter": 3,
+    "p1": 741,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 45,
+    "minute": 28,
+    "clock": 3625,
+    "desc": 42,
+    "html": "Careless pass by \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e, \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e turn it over.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535030,
+    "type": 5,
+    "quarter": 3,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 45,
+    "minute": 29,
+    "clock": 3646,
+    "desc": 60,
+    "html": "Careless pass by \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e, \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e turn it over.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535031,
+    "type": 4,
+    "quarter": 3,
+    "p1": 734,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 44,
+    "awayScore": 45,
+    "minute": 29,
+    "clock": 3671,
+    "desc": 35,
+    "html": "No good for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535032,
+    "type": 7,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 29,
+    "clock": 3692,
+    "desc": 371,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e lets it fly from downtown. All net! Three points. The result is \u003cb\u003e44 - 48\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535033,
+    "type": 10,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 29,
+    "clock": 3714,
+    "desc": 117,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e fouls \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e on the shot. Two free throws coming.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535034,
+    "type": 16,
+    "quarter": 3,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 29,
+    "clock": 3714,
+    "desc": 382,
+    "html": "Nothing from the line for \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e: zero from two.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2535035,
+    "type": 9,
+    "quarter": 3,
+    "p1": 14185,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 30,
+    "clock": 3737,
+    "desc": 95,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535036,
+    "type": 34,
+    "quarter": 3,
+    "p1": 0,
+    "p2": 0,
+    "side1": "",
+    "side2": "",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 30,
+    "clock": 3772,
+    "desc": 265,
+    "html": "End of the quarter: \u003cb\u003e44 - 48\u003c/b\u003e.",
+    "credits": []
+   },
+   {
+    "id": 2535037,
+    "type": 10,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 44,
+    "awayScore": 48,
+    "minute": 30,
+    "clock": 3892,
+    "desc": 104,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535038,
+    "type": 14,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 46,
+    "awayScore": 48,
+    "minute": 30,
+    "clock": 3892,
+    "desc": 142,
+    "html": "Two from two at the line for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e. The score is now \u003cb\u003e46 - 48\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "ftm": 2,
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2535039,
+    "type": 1,
+    "quarter": 4,
+    "p1": 14185,
+    "p2": 14188,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 50,
+    "minute": 30,
+    "clock": 3916,
+    "desc": 333,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e finds \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e under the basket and he finishes it. Two points. The result is \u003cb\u003e46 - 50\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2535040,
+    "type": 5,
+    "quarter": 4,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 46,
+    "awayScore": 50,
+    "minute": 31,
+    "clock": 3936,
+    "desc": 58,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e travels. Turnover.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535041,
+    "type": 8,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 14186,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 50,
+    "minute": 31,
+    "clock": 3959,
+    "desc": 91,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e attempts a three-pointer, but the shot is wide. Next we see very physical challenge, \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e is the strongest and wins the possession for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3a": 1,
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535042,
+    "type": 27,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 31,
+    "clock": 3978,
+    "desc": 423,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e46 - 52\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535043,
+    "type": 10,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 31,
+    "clock": 3996,
+    "desc": 106,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535044,
+    "type": 16,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 31,
+    "clock": 3996,
+    "desc": 331,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e misses both free throws.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2535045,
+    "type": 6,
+    "quarter": 4,
+    "p1": 14187,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 31,
+    "clock": 4015,
+    "desc": 62,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e picks \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e's pocket and takes off.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535046,
+    "type": 26,
+    "quarter": 4,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 32,
+    "clock": 4037,
+    "desc": 414,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e coughs it up in transition. \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e waste the steal.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535047,
+    "type": 4,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 734,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 32,
+    "clock": 4059,
+    "desc": 504,
+    "html": "No good for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 734,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535048,
+    "type": 4,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 32,
+    "clock": 4079,
+    "desc": 34,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e cleans the defensive glass.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535049,
+    "type": 4,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 32,
+    "clock": 4098,
+    "desc": 359,
+    "html": "Without hesitation \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e shoots from the short distance, but it's a miss and the ball is grabbed by \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e. He waits for his guards to pick up the tempo. \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e in offense.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535050,
+    "type": 4,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 52,
+    "minute": 33,
+    "clock": 4122,
+    "desc": 34,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e cleans the defensive glass.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535051,
+    "type": 1,
+    "quarter": 4,
+    "p1": 14188,
+    "p2": 14189,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 46,
+    "awayScore": 54,
+    "minute": 33,
+    "clock": 4142,
+    "desc": 492,
+    "html": "Nice ball movement by \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e assists, \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e scores. Score is \u003cb\u003e46 - 54\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14189,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2535052,
+    "type": 8,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 743,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 46,
+    "awayScore": 54,
+    "minute": 33,
+    "clock": 4165,
+    "desc": 85,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e misses from three, but \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e grabs the offensive rebound.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535053,
+    "type": 29,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 13379,
+    "side1": "home",
+    "side2": "home",
+    "homeScore": 46,
+    "awayScore": 54,
+    "minute": 33,
+    "clock": 4185,
+    "desc": 392,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses but \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e keeps the ball alive for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "oreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535054,
+    "type": 27,
+    "quarter": 4,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 48,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4204,
+    "desc": 232,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e keeps his composure and scores two. The result is \u003cb\u003e48 - 54\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535055,
+    "type": 6,
+    "quarter": 4,
+    "p1": 14187,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 48,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4225,
+    "desc": 64,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e is not careful enough when handling the ball and \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e steals it!",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535056,
+    "type": 23,
+    "quarter": 4,
+    "p1": 744,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 50,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4246,
+    "desc": 200,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e run, and \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e converts the layup in transition. Score is \u003cb\u003e50 - 54\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 744,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535057,
+    "type": 4,
+    "quarter": 4,
+    "p1": 14185,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 50,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4266,
+    "desc": 288,
+    "html": "No good for \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535058,
+    "type": 10,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 14188,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 50,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4284,
+    "desc": 106,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e is hacked by \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e going up. He is heading to the line.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535059,
+    "type": 14,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 52,
+    "awayScore": 54,
+    "minute": 34,
+    "clock": 4284,
+    "desc": 144,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e calmly sinks both free throws. The result is \u003cb\u003e52 - 54\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "ftm": 2,
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2535060,
+    "type": 9,
+    "quarter": 4,
+    "p1": 14187,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 52,
+    "awayScore": 54,
+    "minute": 35,
+    "clock": 4304,
+    "desc": 101,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e misses the three and \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e takes the rebound.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg3a": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535061,
+    "type": 4,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 14187,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 52,
+    "awayScore": 54,
+    "minute": 35,
+    "clock": 4326,
+    "desc": 189,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses and \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e cleans the defensive glass.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14187,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535062,
+    "type": 6,
+    "quarter": 4,
+    "p1": 14188,
+    "p2": 741,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 52,
+    "awayScore": 54,
+    "minute": 35,
+    "clock": 4349,
+    "desc": 70,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e dribbles and passes the ball behind his back... straight to an opponent. \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e has the ball.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 741,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535063,
+    "type": 26,
+    "quarter": 4,
+    "p1": 741,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 52,
+    "awayScore": 54,
+    "minute": 35,
+    "clock": 4368,
+    "desc": 417,
+    "html": "Too fast for his own good: \u003cfont color=#008000\u003e\u003cb\u003eRivera\u003c/b\u003e\u003c/font\u003e travels on the break.",
+    "credits": [
+     {
+      "id": 741,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535064,
+    "type": 1,
+    "quarter": 4,
+    "p1": 14187,
+    "p2": 14188,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 52,
+    "awayScore": 56,
+    "minute": 36,
+    "clock": 4391,
+    "desc": 328,
+    "html": "Nice ball movement by \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e: \u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e assists, \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e scores. Score is \u003cb\u003e52 - 56\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14188,
+      "side": "away",
+      "ast": 1
+     }
+    ]
+   },
+   {
+    "id": 2535065,
+    "type": 4,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 14185,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 52,
+    "awayScore": 56,
+    "minute": 36,
+    "clock": 4412,
+    "desc": 504,
+    "html": "No good for \u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#FF0000\u003e\u003cb\u003eSunvale Rockets\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg2a": 1
+     },
+     {
+      "id": 14185,
+      "side": "away",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535066,
+    "type": 7,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 52,
+    "awayScore": 59,
+    "minute": 36,
+    "clock": 4435,
+    "desc": 73,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e pulls up from beyond the arc and drains it. The score is now \u003cb\u003e52 - 59\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535067,
+    "type": 7,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 55,
+    "awayScore": 59,
+    "minute": 36,
+    "clock": 4453,
+    "desc": 370,
+    "html": "Only few seconds are left for an attack when \u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e hammers a 3-pointer from out of nowhere. Score is \u003cb\u003e55 - 59\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535068,
+    "type": 4,
+    "quarter": 4,
+    "p1": 14185,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 55,
+    "awayScore": 59,
+    "minute": 37,
+    "clock": 4476,
+    "desc": 288,
+    "html": "No good for \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535069,
+    "type": 32,
+    "quarter": 4,
+    "p1": 0,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 55,
+    "awayScore": 59,
+    "minute": 37,
+    "clock": 4497,
+    "desc": 255,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e charges into a defender who had his feet set. Offensive foul.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535070,
+    "type": 6,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 13379,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 55,
+    "awayScore": 59,
+    "minute": 37,
+    "clock": 4521,
+    "desc": 509,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e picks \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e's pocket and takes off.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 13379,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535071,
+    "type": 23,
+    "quarter": 4,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 57,
+    "awayScore": 59,
+    "minute": 37,
+    "clock": 4543,
+    "desc": 202,
+    "html": "Fast break for \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e and he has no trouble converting it. \u003cb\u003e57 - 59\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535072,
+    "type": 7,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 57,
+    "awayScore": 62,
+    "minute": 38,
+    "clock": 4561,
+    "desc": 80,
+    "html": "After a quick dribble on the right \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e over-jumps his guard and scores for three! The score is \u003cb\u003e57 - 62\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535073,
+    "type": 5,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 57,
+    "awayScore": 62,
+    "minute": 38,
+    "clock": 4580,
+    "desc": 59,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e loses the handle and gives it away.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535074,
+    "type": 7,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 57,
+    "awayScore": 65,
+    "minute": 38,
+    "clock": 4600,
+    "desc": 514,
+    "html": "Only few seconds are left for an attack when \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e hammers a 3-pointer from out of nowhere. Score is \u003cb\u003e57 - 65\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535075,
+    "type": 12,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 14189,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 38,
+    "clock": 4623,
+    "desc": 134,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e scores through the contact from \u003cfont color=#FF0000\u003e\u003cb\u003eQuiroz\u003c/b\u003e\u003c/font\u003e! And the free throw to come. The result is \u003cb\u003e59 - 65\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fg2m": 1,
+      "fg2a": 1
+     },
+     {
+      "id": 14189,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535076,
+    "type": 22,
+    "quarter": 4,
+    "p1": 743,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 38,
+    "clock": 4623,
+    "desc": 195,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e misses the bonus free throw.",
+    "credits": [
+     {
+      "id": 743,
+      "side": "home",
+      "fta": 1
+     }
+    ]
+   },
+   {
+    "id": 2535077,
+    "type": 4,
+    "quarter": 4,
+    "p1": 14185,
+    "p2": 744,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4642,
+    "desc": 288,
+    "html": "No good for \u003cfont color=#FF0000\u003e\u003cb\u003eAhumada\u003c/b\u003e\u003c/font\u003e. \u003cfont color=#008000\u003e\u003cb\u003eJiménez\u003c/b\u003e\u003c/font\u003e secures the rebound for \u003cfont color=#008000\u003e\u003cb\u003ePinecrest Bears\u003c/b\u003e\u003c/font\u003e.",
+    "credits": [
+     {
+      "id": 14185,
+      "side": "away",
+      "fg2a": 1
+     },
+     {
+      "id": 744,
+      "side": "home",
+      "dreb": 1
+     }
+    ]
+   },
+   {
+    "id": 2535078,
+    "type": 10,
+    "quarter": 4,
+    "p1": 13379,
+    "p2": 14186,
+    "side1": "home",
+    "side2": "away",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4664,
+    "desc": 119,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e fouls \u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e on the shot. Two free throws coming.",
+    "credits": [
+     {
+      "id": 14186,
+      "side": "away",
+      "pf": 1
+     }
+    ]
+   },
+   {
+    "id": 2535079,
+    "type": 16,
+    "quarter": 4,
+    "p1": 13379,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4664,
+    "desc": 160,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eRamírez\u003c/b\u003e\u003c/font\u003e misses both free throws.",
+    "credits": [
+     {
+      "id": 13379,
+      "side": "home",
+      "fta": 2
+     }
+    ]
+   },
+   {
+    "id": 2535080,
+    "type": 38,
+    "quarter": 4,
+    "p1": 14186,
+    "p2": 14181,
+    "side1": "away",
+    "side2": "away",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4687,
+    "desc": 489,
+    "html": "Fifth foul for \u003cfont color=#FF0000\u003e\u003cb\u003eVillegas\u003c/b\u003e\u003c/font\u003e, who heads to the bench. \u003cfont color=#FF0000\u003e\u003cb\u003eRuiz\u003c/b\u003e\u003c/font\u003e replaces him.",
+    "credits": []
+   },
+   {
+    "id": 2535081,
+    "type": 5,
+    "quarter": 4,
+    "p1": 14188,
+    "p2": 0,
+    "side1": "away",
+    "side2": "",
+    "homeScore": 59,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4687,
+    "desc": 364,
+    "html": "\u003cfont color=#FF0000\u003e\u003cb\u003eRomero\u003c/b\u003e\u003c/font\u003e travels. Turnover.",
+    "credits": [
+     {
+      "id": 14188,
+      "side": "away",
+      "to": 1
+     }
+    ]
+   },
+   {
+    "id": 2535082,
+    "type": 7,
+    "quarter": 4,
+    "p1": 734,
+    "p2": 0,
+    "side1": "home",
+    "side2": "",
+    "homeScore": 62,
+    "awayScore": 65,
+    "minute": 39,
+    "clock": 4711,
+    "desc": 83,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eTorres\u003c/b\u003e\u003c/font\u003e pulls up from beyond the arc and drains it. The score is now \u003cb\u003e62 - 65\u003c/b\u003e.",
+    "credits": [
+     {
+      "id": 734,
+      "side": "home",
+      "fg3m": 1,
+      "fg3a": 1
+     }
+    ]
+   },
+   {
+    "id": 2535083,
+    "type": 6,
+    "quarter": 4,
+    "p1": 14187,
+    "p2": 743,
+    "side1": "away",
+    "side2": "home",
+    "homeScore": 62,
+    "awayScore": 65,
+    "minute": 40,
+    "clock": 4734,
+    "desc": 71,
+    "html": "\u003cfont color=#008000\u003e\u003cb\u003eCampos\u003c/b\u003e\u003c/font\u003e reads the pass and steals it from \u003cfont color=#FF0000\u003e\u003cb\u003eMorales\u003c/b\u003e\u003c/font\u003e!",
+    "credits": [
+     {
+      "id": 14187,
+      "side": "away",
+      "to": 1
+     },
+     {
+      "id": 743,
+      "side": "home",
+      "stl": 1
+     }
+    ]
+   },
+   {
+    "id": 2535084,
+    "type": 36,
+    "quarter": 4,
+    "p1": 0,
+    "p2": 0,
+    "side1": "",
+    "side2": "",
+    "homeScore": 62,
+    "awayScore": 65,
+    "minute": 40,
+    "clock": 4772,
+    "desc": 269,
+    "html": "The final buzzer sounds. That is the game.",
+    "credits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,121 @@
+:root { color-scheme: light; font-family: Arial, sans-serif; color: #1f2937; background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #45613d; }
+button, select, input { font: inherit; }
+button, select, summary { cursor: pointer; }
+button, select { padding: 7px 10px; border: 1px solid #c3c8cf; border-radius: 4px; background: #fff; color: #1f2937; }
+button:hover { background: #eceef1; }
+button[aria-pressed="true"] { color: #fff; background: #56704b; }
+:focus-visible { outline: 3px solid #c47d22; outline-offset: 3px; }
+[hidden] { display: none !important; }
+.replay-window { max-width: 1600px; margin: auto; padding: 18px; }
+.replay-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.replay-heading h1 { font-size: 21px; margin: 0; }
+.replay-alpha { display: inline-block; margin-left: 6px; padding: 2px 7px; border-radius: 9px; background: #c47d22; color: #fff; font-size: 10px; font-weight: bold; letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; }
+.replay-heading > span { color: #5b6370; font-size: 13px; }
+.replay-links { display: flex; flex-wrap: wrap; gap: 18px; margin: 14px 0; font-size: 13px; }
+.replay-status { padding: 9px 12px; background: #eceef1; border-left: 4px solid #56704b; font-size: 13px; }
+.replay-status[data-state="live_reconnect"], .replay-status[data-state="live_session"] { background: #fff7e7; border-color: #c47d22; }
+.replay-grid { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr); gap: 16px; }
+.replay-grid:focus { outline: none; }
+.replay-main { min-width: 0; }
+.replay-card { border: 1px solid #dde1e6; border-radius: 6px; background: linear-gradient(#fcfcfd, #f3f4f6); overflow: hidden; }
+.replay-tv { min-height: 135px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 1.2fr); gap: 14px; padding: 16px; background: #263d35; color: #fff; }
+.replay-spot { display: flex; justify-content: center; flex-direction: column; gap: 6px; min-width: 0; color: #e0e9df; font-size: 14px; }
+.replay-spot small { display: block; margin-top: 4px; font-size: 12px; color: #cbdacb; }
+.replay-spot-active { flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; }
+.replay-spot-active > div { min-width: 0; }
+.replay-spot-active strong { display: block; overflow-wrap: anywhere; }
+.replay-spot-active span { display: block; margin-top: 7px; font-weight: bold; }
+.replay-portrait { flex: 0 0 60px; width: 60px; height: 90px; background: #2a3148; border-radius: 3px; overflow: hidden; }
+.replay-portrait svg { display: block; width: 100%; height: 100%; }
+.replay-board { min-width: 0; }
+.replay-board-row { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+.replay-board-row a { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; min-width: 0; flex: 1; }
+.replay-board-row a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.replay-board-row img { flex-shrink: 0; width: 28px; height: 28px; object-fit: contain; }
+.replay-board-row b { min-width: 40px; font-size: 26px; text-align: right; font-variant-numeric: tabular-nums; }
+.replay-clock { min-height: 20px; margin-top: 6px; text-align: right; font-size: 12px; color: #cedfca; }
+.replay-dot { display: inline-block; flex-shrink: 0; width: 9px; height: 9px; border: 1px solid #fff; border-radius: 50%; }
+.replay-home > .replay-dot, .replay-dot.replay-home { background: #56704b; }
+.replay-away > .replay-dot, .replay-dot.replay-away { background: #a30006; }
+.replay-stage { width: 100%; background: #c99a62; }
+.replay-stage canvas { display: block; max-width: 100%; aspect-ratio: 458 / 292; width: 100%; }
+/* The tactics: a column a team under its name and colour, a row for the
+   offence and one for the defence. */
+.replay-tactics { width: 100%; table-layout: fixed; border-collapse: collapse; background: #f7f8fa; border-top: 1px solid #dde1e6; font-size: 12px; }
+.replay-tactics th, .replay-tactics td { padding: 6px 14px; text-align: left; }
+.replay-tactics thead td { width: 64px; }
+.replay-tactics thead th { padding-top: 10px; padding-bottom: 7px; border-bottom: 2px solid #dde1e6; font-weight: bold; color: #1f2937; }
+.replay-tactics thead th > span { display: inline-block; max-width: calc(100% - 16px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: middle; }
+.replay-tactics thead .replay-dot { margin-right: 7px; border-color: transparent; vertical-align: middle; }
+.replay-tactics tbody th { font-size: 10px; font-weight: bold; letter-spacing: .06em; text-transform: uppercase; color: #6b7280; }
+.replay-tactics tbody td { font-weight: bold; color: #263d35; }
+.replay-tactic-icon { width: 15px; height: 15px; margin-right: 6px; vertical-align: -3px; color: #45613d; }
+.replay-tactics tbody tr + tr > * { border-top: 1px solid #e5e7eb; }
+.replay-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 12px; border-top: 1px solid #dde1e6; font-size: 12px; }
+.replay-speed { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; }
+.replay-seek { flex: 1; min-width: 160px; accent-color: #56704b; }
+.replay-count { white-space: nowrap; font-variant-numeric: tabular-nums; color: #5b6370; }
+.replay-commentary { display: flex; flex-direction: column; min-width: 0; align-self: start; }
+.replay-commentary h2, .replay-stats summary { margin: 0; padding: 12px 14px; font-size: 14px; background: #eceef1; font-weight: bold; }
+.replay-feed { height: min(680px, 75vh); overflow-y: auto; padding: 4px 14px; scrollbar-gutter: stable; font-size: 13px; line-height: 1.6; }
+.replay-feed p { display: flex; gap: 8px; margin: 0; padding: 10px 0; border-bottom: 1px solid #e5e7eb; }
+.replay-feed p.current { background: #e4e7eb; }
+.replay-minute { min-width: 27px; font-size: 11px; color: #5b6370; }
+.replay-empty { color: #5b6370; }
+.replay-notice { padding: 16px; border: 1px solid #dde1e6; border-radius: 4px; background: linear-gradient(#fcfcfd, #f3f4f6); font-size: 14px; }
+.replay-stats { margin-top: 14px; }
+/* The box score in the match page's style (forever.css, .mi-boxscore; the
+ * user, 2026-12-10: bring it to the viewer): the header a rounded strip, a
+ * faint rule between the rows, and each team's rows, its total included, one
+ * outline in the colour of its caption. Each team is its own table here, so
+ * a block is a table's body and foot. As there, the lines are inset shadows,
+ * because the gap under the header is a transparent top border on the first
+ * row, and its corners are 8px by 14px so that, less that 6px border, the
+ * line turns on a round 8px. The scrolling box stands 6px inside the card,
+ * so no outline touches its edge. */
+#replay-stats { margin: 6px; overflow-x: auto; }
+.replay-box { --replay-rule: #dde1e6; width: 100%; border-collapse: separate; border-spacing: 0; margin-bottom: 8px; font-size: 11px; font-variant-numeric: tabular-nums; }
+.replay-box.replay-home { --replay-side: #56704b; }
+.replay-box.replay-away { --replay-side: #a30006; }
+.replay-box caption { text-align: left; padding: 10px 12px; color: var(--replay-side); font-weight: bold; }
+.replay-box th, .replay-box td { padding: 6px; text-align: right; white-space: nowrap; }
+/* The narrow first column carries the player's move mark (stats.js,
+ * playerMoves), as the report's .mi-move, so the names keep one left edge. */
+.replay-box :is(th, td).replay-move { width: 12px; padding-left: 12px; padding-right: 0; }
+.replay-box td.replay-move img { display: block; margin: 0 auto; }
+.replay-box :is(th, td).replay-player { padding-left: 8px; text-align: left; }
+.replay-box th:last-child, .replay-box td:last-child { padding-right: 12px; }
+.replay-box th { background: #eceef1; color: #5b6370; font-weight: 600; letter-spacing: .03em; }
+.replay-box th:first-child { border-radius: 6px 0 0 6px; }
+.replay-box th:last-child { border-radius: 0 6px 6px 0; }
+.replay-box :is(tbody, tfoot) td {
+  background-color: #fafbfc;
+  background-clip: padding-box;
+  box-shadow: inset var(--replay-left, 0 0 transparent), inset var(--replay-right, 0 0 transparent),
+    inset var(--replay-top, 0 1px 0 var(--replay-rule)), inset var(--replay-bottom, 0 0 transparent);
+}
+.replay-box :is(tbody, tfoot) td:first-child { --replay-left: 1px 0 0 var(--replay-side); }
+.replay-box :is(tbody, tfoot) td:last-child { --replay-right: -1px 0 0 var(--replay-side); }
+.replay-box :is(tbody tr:first-child, tbody:empty + tfoot tr) > td { --replay-top: 0 1px 0 var(--replay-side); border-top: 6px solid transparent; }
+.replay-box :is(tbody tr:first-child, tbody:empty + tfoot tr) > td:first-child { border-top-left-radius: 8px 14px; }
+.replay-box :is(tbody tr:first-child, tbody:empty + tfoot tr) > td:last-child { border-top-right-radius: 8px 14px; }
+.replay-box tfoot td { --replay-bottom: 0 -1px 0 var(--replay-side); font-weight: bold; }
+.replay-box tfoot td:first-child { border-bottom-left-radius: 8px; }
+.replay-box tfoot td:last-child { border-bottom-right-radius: 8px; }
+.replay-box tbody tr:hover td { background-color: #eceef1; }
+.replay-on-court td.replay-player { font-weight: bold; }
+@media (max-width: 900px) {
+  .replay-grid { grid-template-columns: minmax(0, 1fr); }
+  .replay-feed { height: 350px; }
+}
+@media (max-width: 520px) {
+  .replay-window { padding: 10px; }
+  .replay-tv { grid-template-columns: minmax(0, 1fr); padding: 12px; gap: 10px; }
+  .replay-spot { order: 2; min-height: 65px; font-size: 12px; border-top: 1px solid #52685b; padding-top: 9px; }
+  .replay-board-row b { font-size: 24px; }
+  .replay-speed { margin-left: 0; }
+  .replay-seek { flex-basis: calc(100% - 70px); }
+}
