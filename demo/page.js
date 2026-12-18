@@ -45,6 +45,12 @@ async function start() {
   document.title = `${replay.home.name} – ${replay.away.name} · Match viewer`
   text('demo-arena', replay.arena)
   text('demo-crowd', `${replay.crowd} spectators`)
+  // Each club's logo beside its name, as the game's scoreboard has it
+  // (matchlogo); a club without one shows only the name.
+  for (const side of ['home', 'away']) {
+    const logo = document.getElementById(`demo-${side}-logo`)
+    if (replay[side].logo) { logo.src = replay[side].logo; logo.hidden = false }
+  }
   text('demo-home', replay.home.name)
   text('demo-away', replay.away.name)
   text('demo-home-tactics', replay.home.name)

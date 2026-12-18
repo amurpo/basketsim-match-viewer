@@ -66,7 +66,7 @@
   "home": {
    "id": 1,
    "name": "Northfield Owls",
-   "logo": "",
+   "logo": "data/logos/northfield-owls.png",
    "jersey": {
     "id": "jersey4",
     "colors": [
@@ -79,7 +79,7 @@
   "away": {
    "id": 2,
    "name": "Harbor City Sharks",
-   "logo": "",
+   "logo": "data/logos/harbor-city-sharks.png",
    "jersey": {
     "id": "jersey",
     "colors": [

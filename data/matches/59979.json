@@ -66,7 +66,7 @@
   "home": {
    "id": 1,
    "name": "Pinecrest Bears",
-   "logo": "",
+   "logo": "data/logos/pinecrest-bears.png",
    "jersey": {
     "id": "jersey",
     "colors": [
@@ -79,7 +79,7 @@
   "away": {
    "id": 2,
    "name": "Sunvale Rockets",
-   "logo": "",
+   "logo": "data/logos/sunvale-rockets.png",
    "jersey": {
     "id": "jersey4",
     "colors": [

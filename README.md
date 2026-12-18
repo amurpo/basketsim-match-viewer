@@ -48,6 +48,7 @@ event types and the event table has 43.
 | `static/faces.js`, `static/facesjs/` | the players' portraits |
 | `demo/` | this repository's page: loads a sample match and starts the viewer |
 | `data/matches/<id>.json` | sample matches, listed in `data/index.json` |
+| `data/logos/` | the sample clubs' logos |
 | `tools/match-viewer.test.mjs` | the tests |
 
 ## The data
@@ -68,11 +69,11 @@ English here). In `replay`:
   engine chose: it tells a lay-up from a jumper), the commentary itself as
   `html`, and the box-score `credits` it gives.
 
-The sample matches were played on a test copy of the game. The clubs' names
-and arenas were replaced by invented ones and their logos left out; the
-shirts, the faces and the players' names are the game's own. As in the game,
-a club run by the computer, or by a manager who is not a supporter, plays in
-white.
+The sample matches were played on a test copy of the game. The clubs' names,
+arenas and logos were replaced by invented ones (the logos are in
+`data/logos/`); the shirts, the faces and the players' names are the game's
+own. As in the game, a club run by the computer, or by a manager who is not
+a supporter, plays in white.
 
 ## License
 
