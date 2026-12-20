@@ -618,3 +618,38 @@ test('a fast break is defended to the end', () => {
     }
   }
 })
+
+test('the attack comes up the floor with the ball against a half-court trap', () => {
+  // The user, 2026-12-20: "the players constantly stay behind when plays
+  // start, that should never happen". Against the trap (defence 6) the
+  // handler's team-mates stood where the possession found them until the
+  // trap was over: the ball crossed midcourt with a forward still under the
+  // other ring.
+  const starts = {
+    // After a score: an inbound from under the basket scored on.
+    score: [{ type: 2, p1: 201, p2: 0, side1: 'away', side2: '' }, { type: 4, p1: 101, p2: 201, side1: 'home', side2: 'away' }],
+    // After a defensive rebound: an outlet pass.
+    rebound: [{ type: 4, p1: 201, p2: 101, side1: 'away', side2: 'home' }, { type: 4, p1: 101, p2: 201, side1: 'home', side2: 'away' }],
+  }
+  for (const [start, rows] of Object.entries(starts)) {
+    for (const id of [50, 51, 52, 53, 54, 55, 56, 57]) {
+      const replay = { ...fixture([2, 4]), id, tactics: { home: { off: 0, def: 0 }, away: { off: 0, def: 6 } } }
+      replay.events = replay.events.map((event, k) => ({ ...event, ...rows[k], quarter: 1 }))
+      const production = direct(replay)
+      const clip = production.clips[1]
+      const dir = attackDir('home', 1)
+      let crossed = false
+      for (let t = 0.1; t <= clip.outcomeAt && !crossed; t += 0.1) {
+        const scene = sceneAt(clip, t, production.side)
+        const holder = scene.players.find(p => p.id === scene.ball.holder)
+        if (!holder || production.side.get(holder.id) !== 'home' || holder.x * dir < 0) continue
+        crossed = true
+        for (const p of scene.players) {
+          if (p.id === holder.id || !clip.onCourt.home.includes(p.id)) continue
+          assert.ok(p.x * dir > -4, `${start}, match ${id}: ${p.id} is ${(-p.x * dir).toFixed(1)} m into his own half as the ball crosses midcourt`)
+        }
+      }
+      assert.ok(crossed, `${start}, match ${id}: the ball never crossed midcourt`)
+    }
+  }
+})

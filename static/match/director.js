@@ -538,8 +538,15 @@ function direct1(
       params.start = 'ball picked up'
     }
     st.dead = ''
+    const off = offense(s)
     // The half-court trap (6): two defenders close on the handler as he
-    // crosses midcourt, and he gets rid of it.
+    // crosses midcourt, and he gets rid of it. His team-mates come up the
+    // floor to their spots as he brings it up, and he gets to midcourt when
+    // they get to them. They used to stand where the possession found them
+    // until the trap was over, the inbounder on the baseline, and the ball
+    // was past midcourt with a forward still under the other ring (the
+    // user, 2026-12-20: "the players constantly stay behind when plays
+    // start, that should never happen").
     if (defT === 6) {
       note('half-court trap on the handler')
       // Just past midcourt, on the attack's side.
@@ -547,7 +554,7 @@ function direct1(
       const d1 = st.onCourt[other(s)][0] ?? 0
       const d2 = st.onCourt[other(s)][1] ?? 0
       const trapAt = (k) => ({ x: mid.x + dir * 0.9, y: mid.y + (k === 0 ? 0.8 : -0.8) })
-      c.move({ [handler]: mid, ...(d1 ? { [d1]: trapAt(0) } : {}), ...(d2 ? { [d2]: trapAt(1) } : {}) }, SPEED.jog, 0.8)
+      c.move({ ...off, [handler]: mid, ...(d1 ? { [d1]: trapAt(0) } : {}), ...(d2 ? { [d2]: trapAt(1) } : {}) }, SPEED.jog, 0.8)
       c.pause(0.5)
       const outlet = st.onCourt[s][1] || st.onCourt[s][2]
       if (outlet) {
@@ -557,7 +564,6 @@ function direct1(
     }
     // Bring it up: the attack takes its spots, the defence picks up its men.
     // Fast early breaks (2) push it up at a run.
-    const off = offense(s)
     if (offT === 2) note('fast early breaks: the ball pushed up at a run')
     c.move(off, offT === 2 ? SPEED.run : SPEED.jog, 0.8)
   }
