@@ -567,11 +567,64 @@ test('a blocked shot goes into the blocker\'s raised hand at the top of his jump
       if (last) assert.ok(Math.hypot(at.x - last.x, at.y - last.y) < 7, `match ${id}: the ball jumped at ${t.toFixed(2)}`)
       last = at
     }
-    // And it ends on the floor for the next play to pick up: in match 16463
-    // it stopped in the air at waist height, far from everybody.
+    // And it ends on the floor: in match 16463 it stopped in the air at
+    // waist height, far from everybody.
     const end = scene(clip.dur).ball
     assert.ok(!end.holder && end.z < 0.25, `match ${id}: the ball hangs ${end.z.toFixed(2)} m up`)
   }
+})
+
+test('a blocked shot goes out of bounds, and the attack throws it in where it went out', () => {
+  // The engine gives the ball back to the attack after a block, with no
+  // rebound: the defence sent it out. It used to come down on the court and
+  // lie there (the user, 2026-12-21: "with blocks the ball sometimes stays on
+  // the court and it looks bad").
+  const lines = new Set()
+  const boardX = COURT.halfLength - COURT.boardFromBaseline
+  for (let id = 50; id < 110; id++) {
+    for (const quarter of [1, 3]) {
+      const replay = { ...fixture([31, 2]), id }
+      replay.events = replay.events.map(event => ({ ...event, quarter, p1: 101, side1: 'home' }))
+      const production = direct(replay)
+      const [blocked, play] = production.clips
+      const dir = attackDir('home', quarter)
+      const scene = (clip, t) => sceneAt(clip, t, production.side)
+      const end = scene(blocked, blocked.dur).ball
+      assert.ok(Math.abs(end.x) > COURT.halfLength || Math.abs(end.y) > COURT.halfWidth,
+        `match ${id}, Q${quarter}: the ball lies on the court at ${end.x.toFixed(1)}, ${end.y.toFixed(1)}`)
+      // Never through the backboard on its way out.
+      for (let t = blocked.block.at; t <= blocked.dur; t += 0.005) {
+        const b = scene(blocked, t).ball
+        assert.ok(!(Math.abs(b.x * dir - boardX) < 0.03 && Math.abs(b.y) < 1), `match ${id}, Q${quarter}: the ball went through the board`)
+      }
+      // The next play starts with the attack's throw-in from that line, in
+      // its frontcourt, and never from behind the backboard.
+      const start = play.tag.params.start
+      const endLine = blocked.tag.params.out.includes('end line')
+      lines.add(endLine)
+      assert.equal(start, endLine ? 'baseline throw-in after the block' : 'sideline throw-in after the block')
+      // Where the inbounder is as he passes it in: he gets it stepping onto
+      // the line, as on every throw-in.
+      let inbound = null
+      for (let t = 0; t < play.dur; t += 0.02) {
+        const s = scene(play, t)
+        if (inbound && s.ball.holder !== inbound.id) break
+        if (s.ball.holder) inbound = s.players.find(p => p.id === s.ball.holder)
+      }
+      assert.equal(production.side.get(inbound.id), 'home', `match ${id}, Q${quarter}: the other team threw it in`)
+      assert.ok(inbound.x * dir > 0, `match ${id}, Q${quarter}: thrown in from the backcourt`)
+      if (endLine) {
+        assert.ok(inbound.x * dir > COURT.halfLength - 0.1 && Math.abs(inbound.y) >= 1.15, `match ${id}, Q${quarter}: not on the end line beside the board`)
+      } else {
+        assert.ok(Math.abs(inbound.y) > COURT.halfWidth - 0.1, `match ${id}, Q${quarter}: not on the sideline`)
+      }
+    }
+  }
+  assert.equal(lines.size, 2, 'the ball always goes out over the same line')
+  // A live court throws it in as soon as the block is drawn.
+  const stream = new LiveReplay(liveFixture([31]))
+  assert.ok(stream.idle() > 0)
+  assert.equal(stream.production.side.get(holderOf(stream.production.clips[0])), 'home', 'the attack keeps the ball')
 })
 
 test('a stolen pass ends in the stealer\'s hands, on the passing lane', () => {

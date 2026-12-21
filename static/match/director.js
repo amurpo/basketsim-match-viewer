@@ -2,7 +2,7 @@
 // Plain browser JavaScript; no build step or API client.
 
 import { BALL_OFFSET, Clipper, PASS_SPEED, reachIn, reachTime, SPEED } from './agents.js'
-import { attackDir, benchSpot, COURT, dist, fromHoop, hoop, lerpPt, polar } from './court.js'
+import { attackDir, benchSpot, COURT, dist, fromHoop, hoop, HOOP_X, lerpPt, polar } from './court.js'
 import { eventInfo, FREE_THROWS, SHOT_ZONES } from './families.js'
 
 // The director (the original match viewer): it turns each play of a finished match
@@ -98,6 +98,12 @@ const BLOCK_GATHER = 0.2
 const BLOCK_Z = 2.5
 /** How high, metres, the ball's centre is when it lies on the floor. */
 const BALL_LYING = 0.15
+/**
+ * A throw-in from the end line is never taken from directly behind the
+ * backboard (FIBA, art. 17.2), which is 1.8 m wide: at least this far, metres,
+ * to one side of the court's axis.
+ */
+const BOARD_CLEAR = 1.2
 
 /**
  * A two from this far out (metres from the ring) is a long two: missed and
@@ -150,9 +156,10 @@ const ACTION_EST = {
  * The families after which the ball stays in play, so that a live court can
  * go on with the next possession before its play is published (idle below).
  * After a foul, a quarter's end or a note the ball is dead and the court waits;
- * a substitution leaves it as it was.
+ * a substitution leaves it as it was. After a block the ball is out, and the
+ * attack throws it in as after a turnover the other team does.
  */
-const IDLEABLE = new Set(['made2', 'made3', 'miss2', 'miss3', 'putback', 'turnover', 'offensiveFoul', 'steal', 'break', 'freeThrows'])
+const IDLEABLE = new Set(['made2', 'made3', 'miss2', 'miss3', 'putback', 'turnover', 'offensiveFoul', 'steal', 'break', 'freeThrows', 'block'])
 const IDLE_INFO = { family: 'idle', name: 'Possession' }
 
 /**
@@ -162,6 +169,7 @@ const IDLE_INFO = { family: 'idle', name: 'Possession' }
 function nextAttack(st, sideOf) {
   if (!st.idleable) return ''
   if (st.dead === 'made' || st.dead === 'out') return st.lastAttack ? other(st.lastAttack) : ''
+  if (st.dead === 'blocked') return st.outKeep || ''
   if (st.dead) return ''
   const s = st.holder ? sideOf.get(st.holder) : ''
   return s && st.onCourt[s].includes(st.holder) ? s : ''
@@ -454,6 +462,8 @@ function direct1(
     const s = attack
     const handler = handlerOf(s)
     const ours = st.onCourt[s]
+    // A throw-in in the attack's own frontcourt: nobody brings the ball up.
+    let frontcourt = false
     if (st.dead === 'period' && (st.tipped || ev.quarter > 1)) {
       // A new quarter: a throw-in at the centre line extended, opposite the
       // scorers' table, as FIBA has it (the user, 2026-12-14: "I do not know
@@ -501,7 +511,29 @@ function direct1(
       c.pause(INBOUND_HOLD)
       c.pass(handler)
       params.start = 'inbound after a score'
-    } else if (st.dead === 'out') {
+    } else if (st.dead === 'blocked' && st.outKeep === s) {
+      // The block sent the ball out (the 'block' case), and the attack keeps
+      // it: a throw-in in its frontcourt from the place nearest to where it
+      // went out, never from directly behind the backboard (FIBA, art. 17).
+      // The others are in the half court already and go to their spots
+      // meanwhile; nobody brings the ball up, and there is no press.
+      const cross = st.outAt
+      const endLine = st.outLine === 'end'
+      const sy = (cross.y >= 0 ? 1 : -1)
+      const spot = endLine
+        ? { x: dir * (COURT.halfLength + 0.35), y: sy * Math.max(BOARD_CLEAR, Math.abs(cross.y)) }
+        : { x: cross.x, y: sy * (COURT.halfWidth + 0.35) }
+      const receive = endLine
+        ? fromHoop(dir, between(3.5, 5.5), dir * sy * between(2, 4))
+        : { x: dir * Math.max(1.5, Math.min(HOOP_X - 1, dir * spot.x + between(-1.5, 1.5))), y: spot.y * 0.55 }
+      const inb = inbounder(s, handler, spot)
+      c.settle({ ...offense(s), [inb]: spot, [handler]: receive }, SPEED.run, 0.6, 0, { fly: spot, z: 0.6, arc: 0.3 })
+      c.give(inb)
+      c.pause(INBOUND_HOLD)
+      c.pass(handler)
+      params.start = endLine ? 'baseline throw-in after the block' : 'sideline throw-in after the block'
+      frontcourt = true
+    } else if (st.dead === 'out' || st.dead === 'blocked') {
       // From the sideline, where the ball went out.
       const at = c.ballPos()
       const line = { x: at.x, y: (at.y >= 0 ? 1 : -1) * (COURT.halfWidth + 0.35) }
@@ -547,7 +579,7 @@ function direct1(
     // was past midcourt with a forward still under the other ring (the
     // user, 2026-12-20: "the players constantly stay behind when plays
     // start, that should never happen").
-    if (defT === 6) {
+    if (defT === 6 && !frontcourt) {
       note('half-court trap on the handler')
       // Just past midcourt, on the attack's side.
       const mid = { x: dir * 0.8, y: between(-3, 3) }
@@ -564,7 +596,7 @@ function direct1(
     }
     // Bring it up: the attack takes its spots, the defence picks up its men.
     // Fast early breaks (2) push it up at a run.
-    if (offT === 2) note('fast early breaks: the ball pushed up at a run')
+    if (offT === 2 && !frontcourt) note('fast early breaks: the ball pushed up at a run')
     c.move(off, offT === 2 ? SPEED.run : SPEED.jog, 0.8)
   }
 
@@ -694,6 +726,38 @@ function direct1(
     const ux = d > 0 ? (p.x - rim.x) / d : -dir
     const uy = d > 0 ? (p.y - rim.y) / d : 0
     return { x: p.x - uy * gap, y: p.y + ux * gap }
+  }
+
+  /**
+   * Where a ball blocked at `mark` goes out: the line it crosses ('end' or
+   * 'side'), the point where it crosses it, where it comes down beyond it and
+   * where it stops rolling. Over the sideline when the shot was taken away
+   * from the middle, or now and then from anywhere; otherwise over the end
+   * line, passing the backboard's plane at least BOARD_CLEAR to the shot's
+   * side so that it never flies through the board. Always in the attack's
+   * half.
+   */
+  const blockedOut = (mark) => {
+    const sy = Math.abs(mark.y) > 0.3 ? (mark.y > 0 ? 1 : -1) : (r() < 0.5 ? 1 : -1)
+    const sideline = () => {
+      // Swatted sideways and a little back, towards midcourt.
+      const along = Math.max(2, Math.min(COURT.halfLength - 0.5, dir * mark.x - between(0, 2.5)))
+      const cross = { x: dir * along, y: sy * COURT.halfWidth }
+      const land = { x: dir * (along - between(0, 0.6)), y: sy * (COURT.halfWidth + between(0.6, 1.2)) }
+      const rest = { x: land.x - dir * between(0, 0.3), y: land.y + sy * between(0.3, 0.6) }
+      return { line: 'side', cross, land, rest }
+    }
+    if (Math.abs(mark.y) > 3 || r() < 0.35) return sideline()
+    const land = { x: dir * (COURT.halfLength + between(0.6, 1.2)), y: sy * between(BOARD_CLEAR + 0.4, 5) }
+    // The fraction of the flight done where it passes the board's plane.
+    const u = (dir * (COURT.halfLength - COURT.boardFromBaseline) - mark.x) / (land.x - mark.x)
+    if (u > 0 && sy * (mark.y + u * (land.y - mark.y)) < BOARD_CLEAR) land.y = mark.y + (sy * BOARD_CLEAR - mark.y) / u
+    // Wide enough to clear the board, it would go out over the sideline.
+    if (Math.abs(land.y) > COURT.halfWidth - 0.3) return sideline()
+    const v = (dir * COURT.halfLength - mark.x) / (land.x - mark.x)
+    const cross = { x: dir * COURT.halfLength, y: mark.y + v * (land.y - mark.y) }
+    const rest = { x: land.x + dir * between(0.3, 0.6), y: land.y + sy * between(0, 0.3) }
+    return { line: 'end', cross, land, rest }
   }
 
   /**
@@ -933,10 +997,11 @@ function direct1(
     case 'putback': {
       // A second chance right under the ring, after an offensive rebound.
       const player = ev.p1
-      if (st.dead === 'period') {
+      if (st.dead === 'period' || st.dead === 'blocked') {
         // The quarter ended between the offensive rebound and this shot: the
         // team starts the new one with the throw-in, and the shot comes off a
-        // pass, close in. It was drawn from the bench, the shooter alone.
+        // pass, close in. It was drawn from the bench, the shooter alone. The
+        // same after a block, which sent the ball out.
         halfCourt(family)
         c.pass(player)
       } else if (c.holder !== player) c.pickUp(player)
@@ -1016,9 +1081,10 @@ function direct1(
       // The runner (p1) has the ball from the steal and goes the other way.
       const runner = ev.p1
       const s = attack
-      if (st.dead === 'period') {
+      if (st.dead === 'period' || st.dead === 'blocked') {
         // The steal came at the end of the quarter: the new one starts with
-        // the throw-in, and the runner goes from there.
+        // the throw-in, and the runner goes from there. The engine draws a
+        // fast break after a block now and then, too: the throw-in first.
         setup()
         c.pass(runner)
       } else if (c.holder !== runner) c.pickUp(runner, SPEED.sprint)
@@ -1162,23 +1228,28 @@ function direct1(
       c.beat(BLOCK_RISE, {}, { fly: mark, z: BLOCK_Z, arc: 0.05 })
       outcomeAt = c.t
       block = { shooter: ev.p1, blocker: ev.p2, release, at: outcomeAt }
-      // Swatted away, it comes down to the floor and rolls on a metre, and
-      // lies there for the next play to pick up. It used to stop in the air
-      // at waist height, far from everybody, and hang there until then (the
-      // user, 2026-12-15, with a picture of match 16463). Not a bounce: the
+      // Swatted out of bounds. The engine gives the ball back to the attack
+      // after a block (engine/shot.go: "the loose ball after a block goes to
+      // the OFFENSE"), with no rebound: the one way that happens is a throw-in
+      // after the defence sent the ball out, which setup draws. Over the end
+      // line beside the backboard, or over the sideline on the shot's side;
+      // it comes down out there and rolls on a little (not a bounce: the
       // ball's track is kept ten times a second, and the moment it touched
-      // the floor fell between two of them.
-      const away = polar(dir, between(3, 5.5), between(-90, 90))
-      c.beat(0.5, {}, { fly: away, z: BALL_LYING, arc: 0.8 })
-      const gone = Math.max(0.01, dist(mark, away))
-      const on = {
-        x: Math.max(-COURT.halfLength + 0.4, Math.min(COURT.halfLength - 0.4, away.x + (away.x - mark.x) / gone)),
-        y: Math.max(-COURT.halfWidth + 0.4, Math.min(COURT.halfWidth - 0.4, away.y + (away.y - mark.y) / gone)),
-      }
-      c.beat(0.4, {}, { fly: on, z: BALL_LYING })
+      // the floor fell between two of them). It used to come down on the
+      // court and lie there for the next play to pick up (the user,
+      // 2026-12-21: "with blocks the ball sometimes stays on the court and it
+      // looks bad").
+      const out = blockedOut(mark)
+      c.beat(Math.max(0.5, dist(mark, out.land) / 12), {}, { fly: out.land, z: BALL_LYING, arc: 0.8 })
+      c.beat(0.4, {}, { fly: out.rest, z: BALL_LYING })
+      st.dead = 'blocked'
+      st.outKeep = attack
+      st.outAt = out.cross
+      st.outLine = out.line
       label = 'BLK'
       labelAt = at
       params.block = `${nameOf(ev.p2)} on a two from ${describe(at)}`
+      params.out = `out over the ${out.line === 'end' ? 'end line' : 'sideline'}, ${attack}'s ball`
       c.pause(0.3)
       break
     }
