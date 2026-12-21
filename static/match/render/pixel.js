@@ -1,6 +1,6 @@
 import { COURT, HOOP_X, benchSpot } from '../court.js'
 import { FOOT_X, FOOT_Y, SPRITE_W, bandStyle, beardStyle, frame, hairStyle } from '../art/sprites.js'
-import { FONT_H, MASCOT, MASCOT_FOOT, MASCOT_FUR, banners, cheers, drawText, plain, textWidth } from '../art/arena.js'
+import { FONT_H, MASCOT, MASCOT_FOOT, MASCOT_FUR, MASCOT_PALETTE, banners, cheers, drawText, ownMascot, plain, textWidth } from '../art/arena.js'
 import { CLASSIC_COLORS } from './dots.js'
 import { sceneAt } from './poses.js'
 
@@ -955,16 +955,26 @@ export class PixelRenderer {
   }
 
   // mascot draws the home mascot beyond the far sideline, waving its arms.
-  // Its fur is one of a few colours, the same for a club every match.
+  // Its fur is one of a few colours, the same for a club every match. A club
+  // that drew a mascot of its own (ownMascot) gets that one instead: a single
+  // picture with no arms to wave, so it hops a little higher on the beat.
   mascot(g, now) {
     if (!this.mascots) {
-      const fur = MASCOT_FUR[Math.abs(Number(this.replay.home?.id) || 0) % MASCOT_FUR.length]
       const kit = this.kits.home
-      const colours = rgbOf({
-        o: OUTLINE, e: OUTLINE, f: fur, F: shade(fur, 0.72), c: '#f1dcb4', i: '#ffffff',
-        j: kit.jersey, J: shade(kit.jersey, 0.78), t: kit.trim, w: '#f3f3f0',
-      })
-      this.mascots = { up: spriteCanvas(MASCOT.up, colours), down: spriteCanvas(MASCOT.down, colours) }
+      const own = ownMascot(this.replay.home?.mascot)
+      if (own) {
+        const picture = spriteCanvas(own, rgbOf({
+          ...MASCOT_PALETTE, j: kit.jersey, J: shade(kit.jersey, 0.78), t: kit.trim,
+        }))
+        this.mascots = { up: picture, down: picture, hop: 2 }
+      } else {
+        const fur = MASCOT_FUR[Math.abs(Number(this.replay.home?.id) || 0) % MASCOT_FUR.length]
+        const colours = rgbOf({
+          o: OUTLINE, e: OUTLINE, f: fur, F: shade(fur, 0.72), c: '#f1dcb4', i: '#ffffff',
+          j: kit.jersey, J: shade(kit.jersey, 0.78), t: kit.trim, w: '#f3f3f0',
+        })
+        this.mascots = { up: spriteCanvas(MASCOT.up, colours), down: spriteCanvas(MASCOT.down, colours), hop: 1 }
+      }
     }
     const x = this.sx(MASCOT_SPOT.x)
     if (x < -20 || x > this.buffer.width + 20) return
@@ -972,7 +982,7 @@ export class PixelRenderer {
     const up = Math.floor(now * 2.2) % 2 === 1
     g.fillStyle = 'rgba(40, 24, 10, 0.28)'
     disc(g, x, y, 8, 2.5)
-    g.drawImage(this.mascots[up ? 'up' : 'down'], x - MASCOT_FOOT.x, y - MASCOT_FOOT.y - (up ? 1 : 0))
+    g.drawImage(this.mascots[up ? 'up' : 'down'], x - MASCOT_FOOT.x, y - MASCOT_FOOT.y - (up ? this.mascots.hop : 0))
   }
 
   // dancers brings the dancers on at half-time, and at no other break (the

@@ -193,3 +193,31 @@ export const MASCOT = { down: mascotFrame(false), up: mascotFrame(true) }
 
 /** Fur colours, one per club by its id. */
 export const MASCOT_FUR = ['#8a5a36', '#c9a04a', '#6f7a86', '#3e6fb0', '#a8452f']
+
+// --- a club's own mascot --------------------------------------------------------
+// A club may draw a mascot of its own in place of the bear (the game's arena
+// page, 2026-12-21). It comes as replay.home.mascot: MASCOT_H strings of
+// MASCOT_W keys, a dot being see-through. o is the outline and j/J/t the
+// jersey, its shade and the trim, as on the bear; every other key is one of
+// the fixed colours below, the bear's own among them (white, cream, the five
+// furs and the shades the renderer gives them).
+
+export const MASCOT_PALETTE = {
+  o: '#1d1b26',
+  a: '#ffffff', b: '#b8bcc4', d: '#6f7a86', g: '#505860',
+  h: '#f1dcb4', k: '#d7ad7c', l: '#c9a04a', m: '#8a5a36', n: '#633f27', p: '#a8452f',
+  q: '#d43b3b', r: '#f08a24', s: '#f2d03b', u: '#4f9a3e', v: '#2e6b34',
+  x: '#7fc3ef', y: '#3e6fb0', z: '#2d507f', A: '#7d4fb0', B: '#f2a0b8',
+}
+
+/** The keys that take the home club's colours: the jersey, its shade and the trim. */
+export const MASCOT_CLUB_KEYS = ['j', 'J', 't']
+
+const MASCOT_KEYS = new Set(['.', ...Object.keys(MASCOT_PALETTE), ...MASCOT_CLUB_KEYS])
+
+/** ownMascot is the club's own mascot when it is a whole grid of known keys, else null. */
+export function ownMascot(rows) {
+  const whole = Array.isArray(rows) && rows.length === MASCOT_H &&
+    rows.every(row => typeof row === 'string' && row.length === MASCOT_W && [...row].every(key => MASCOT_KEYS.has(key)))
+  return whole ? rows : null
+}

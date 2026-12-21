@@ -10,6 +10,7 @@ import { LiveReplay } from '../static/match/live.js'
 import { sceneAt } from '../static/match/render/poses.js'
 import { courtTheme, kits, netSwing, PixelRenderer, pose } from '../static/match/render/pixel.js'
 import { periodSounds } from '../static/match/sounds.js'
+import { MASCOT_H, MASCOT_PALETTE, MASCOT_W, ownMascot } from '../static/match/art/arena.js'
 
 function fixture(types = [1, 4, 31, 38, 2, 36]) {
   const lineup = {
@@ -705,4 +706,15 @@ test('the attack comes up the floor with the ball against a half-court trap', ()
       assert.ok(crossed, `${start}, match ${id}: the ball never crossed midcourt`)
     }
   }
+})
+
+test('a club\'s own mascot is drawn only when it is a whole grid of known keys', () => {
+  const keys = ['.', 'j', 'J', 't', ...Object.keys(MASCOT_PALETTE)].join('')
+  const rows = Array.from({ length: MASCOT_H }, (_, y) => Array.from({ length: MASCOT_W }, (_, x) => keys[(x + y) % keys.length]).join(''))
+  assert.equal(ownMascot(rows), rows)
+  assert.equal(ownMascot(undefined), null, 'no mascot: the bear')
+  assert.equal(ownMascot(rows.slice(1)), null, 'a row short')
+  assert.equal(ownMascot([...rows.slice(1), rows[0].slice(1)]), null, 'a pixel short')
+  assert.equal(ownMascot([...rows.slice(1), '#' + rows[0].slice(1)]), null, 'a key with no colour')
+  assert.equal(ownMascot(rows.map(row => [...row])), null, 'rows that are not strings')
 })
