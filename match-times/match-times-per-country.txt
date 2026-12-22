@@ -1,0 +1,83 @@
+Basketsim - match times per country
+All times are server time: Central European Time (CET, or CEST in summer).
+
+Each country has two weekly slots.
+- The first slot is league, all season long.
+- The second slot is for the cup and friendlies, and also for league rounds 2 to 16.
+League rounds 1-16 are played twice a week; rounds 17-26 once a week, in the first slot.
+
+Country          League        Cup / League / Friendly
+Albania          Sun 17:45     Tue 17:15
+Argentina        Sun 21:45     Wed 21:45
+Australia        Sun 09:00     Wed 07:30
+Austria          Sat 19:00     Tue 16:45
+Belarus          Sun 11:15     Wed 18:00
+Belgium          Sun 12:30     Wed 15:00
+Bosnia           Sun 13:00     Wed 20:30
+Brazil           Sun 23:00     Wed 23:00
+Bulgaria         Sat 15:00     Tue 19:30
+Canada           Sat 23:30     Tue 23:00
+Chile            Sun 23:30     Wed 23:30
+China            Sat 08:30     Tue 09:30
+Colombia         Mon 00:30     Thu 00:30
+Croatia          Sun 20:45     Wed 19:15
+Cyprus           Sun 10:00     Tue 13:15
+Czech Republic   Sun 12:00     Wed 15:30
+Denmark          Sat 21:00     Wed 19:30
+Egypt            Sat 09:00     Tue 17:30
+Estonia          Sun 14:00     Wed 12:00
+Finland          Sat 19:30     Tue 20:00
+France           Sat 20:00     Tue 15:30
+FYR Macedonia    Sun 17:30     Wed 19:00
+Georgia          Sun 15:30     Wed 14:30
+Germany          Sat 18:30     Tue 16:15
+Greece           Sat 16:40     Tue 10:00
+Hong Kong        Sun 07:30     Tue 07:30
+Hungary          Sat 20:30     Tue 20:30
+India            Sun 11:00     Tue 09:00
+Indonesia        Sat 06:30     Wed 07:00
+Ireland          Sun 21:15     Wed 21:20
+Israel           Sun 19:00     Wed 16:00
+Italy            Sat 12:30     Tue 18:00
+Japan            Sun 08:30     Wed 08:30
+Latvia           Sat 10:30     Wed 13:30
+Lithuania        Sat 17:45     Tue 13:45
+Malaysia         Sun 07:00     Tue 07:00
+Malta            Sun 14:30     Wed 16:30
+Mexico           Sat 23:00     Tue 23:30
+Montenegro       Sat 11:30     Tue 12:00
+Netherlands      Sun 20:15     Wed 20:00
+New Zealand      Sat 07:30     Wed 06:30
+Norway           Sat 15:15     Wed 15:45
+Peru             Sat 23:45     Wed 00:30
+Philippines      Sat 07:00     Wed 06:00
+Poland           Sun 10:30     Wed 11:00
+Portugal         Sat 22:30     Tue 22:00
+Puerto Rico      Sun 22:10     Wed 22:10
+Romania          Sat 10:00     Wed 10:00
+Russia           Sun 09:30     Wed 09:30
+Serbia           Sat 13:30     Tue 12:45
+Slovakia         Sat 14:00     Tue 14:30
+Slovenia         Sun 16:00     Wed 17:30
+South Korea      Sun 08:00     Tue 08:00
+Spain            Sat 21:30     Tue 11:00
+Sweden           Sun 11:30     Wed 21:00
+Switzerland      Sun 19:45     Wed 18:30
+Thailand         Sat 08:00     Tue 08:30
+Tunisia          Sun 15:00     Tue 12:30
+Turkey           Sun 18:00     Wed 08:00
+Ukraine          Sat 14:30     Wed 12:30
+United Kingdom   Sun 18:30     Tue 21:15
+Uruguay          Sun 22:30     Wed 22:30
+USA              Sun 00:15     Wed 00:00
+Venezuela        Mon 00:00     Thu 00:00
+
+International competitions, the same for every country:
+Champions Series and Cup Winners Series   Thu 18:30
+Fair Play Cup                              Thu 21:00
+
+Times shortly after midnight (Peru, USA, Colombia, Venezuela) fall on the next day in
+Central European Time. For example, the USA's "Wed 00:00" is Tuesday evening in the USA.
+
+Each country's page shows its own two slots, and the Matches page has a time zone view that
+turns your club's match times into your own time.
